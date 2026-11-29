@@ -94,7 +94,7 @@ export const FullBleed: React.FC<{ actives: Active[]; t: number; ep: string; dar
         const ins = a.ins;
         const [fx, fy] = ins.focus ?? [0.5, 0.5];
         return (
-          <AbsoluteFill key={i} style={{ opacity: env(a, t), overflow: "hidden" }}>
+          <AbsoluteFill key={i} style={{ opacity: dark ? 1 : env(a, t), overflow: "hidden" }}>
             <Sequence from={Math.round(a.start * fps)} layout="none">
               <Video
                 src={staticFile(`${ep}/media/${ins.src}.mp4`)}

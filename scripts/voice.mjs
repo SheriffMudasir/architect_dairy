@@ -10,6 +10,7 @@
 // Word timings: provider timestamps when available (ElevenLabs), otherwise a
 // pause-anchored aligner (no extra downloads needed).
 import fs from "node:fs";
+import { execFileSync } from "node:child_process";
 import path from "node:path";
 import { duration, loadConfig, loadScript, parseArgs, readTimeline, silences, timelinePath, writeTimeline } from "./lib.mjs";
 import { getTTS } from "./providers/tts.mjs";
@@ -97,7 +98,9 @@ const buildTimeline = () => {
     // provider timestamps (if saved) win; otherwise align by pauses + syllables
     const wf = path.join(OUT, `${b.id}.words.json`);
     let ws = fs.existsSync(wf) ? JSON.parse(fs.readFileSync(wf, "utf8")) : null;
-    if (!ws?.length) ws = alignBeat(b.text, dur, silences(f));
+    // real clips carry their own (burned-in) subtitles: no caption words for them
+    if (b.clip) ws = [];
+    else if (!ws?.length) ws = alignBeat(b.text, dur, silences(f));
     ws.forEach((w) =>
       words.push({ text: words.length ? " " + w.text : w.text, startMs: Math.round((t + w.start) * 1000), endMs: Math.round((t + Math.min(w.end, dur)) * 1000) }),
     );
@@ -120,6 +123,14 @@ if (!args.includes("--timeline")) {
     if (only.length && !only.includes(b.id)) continue;
     if (!only.length && fs.existsSync(path.join(OUT, `${b.id}.wav`)) && !args.includes("--force")) continue;
     const out = path.join(OUT, `${b.id}.wav`);
+    if (b.clip) {
+      // a real clip: cut its audio from the source video and match loudness to the narration
+      const src = `public/${ep}/media/${b.clip.src}.mp4`;
+      execFileSync("ffmpeg", ["-loglevel", "error", "-y", "-ss", String(b.clip.from), "-to", String(b.clip.to), "-i", src, "-vn", "-ac", "2", "-ar", "48000", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", out]);
+      fs.rmSync(path.join(OUT, `${b.id}.words.json`), { force: true });
+      console.log(`  ${b.id}  (clip ${b.clip.src} ${b.clip.from}–${b.clip.to}s)`);
+      continue;
+    }
     const { words } = await tts.synth(b.text, out, b, ep);
     const wf = path.join(OUT, `${b.id}.words.json`);
     if (words?.length) fs.writeFileSync(wf, JSON.stringify(words));

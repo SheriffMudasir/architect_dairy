@@ -1,0 +1,111 @@
+[
+  {
+    "name": "talk",
+    "file": "ep07/media/talk.jpg",
+    "provider": "clip",
+    "title": "Art for Tomorrow conversation, Design Doha 2026",
+    "creator": "Design Doha / Qatar Museums",
+    "license": "short excerpt for commentary",
+    "source": "",
+    "label": "VIDEO · DESIGN DOHA / QATAR MUSEUMS"
+  },
+  {
+    "name": "poster-mayassa",
+    "file": "ep07/media/poster-mayassa.jpg",
+    "provider": "clip",
+    "title": "Still from Design Doha 2026 conversation",
+    "creator": "Design Doha / Qatar Museums",
+    "license": "short excerpt for commentary",
+    "source": "",
+    "label": "VIDEO · DESIGN DOHA / QATAR MUSEUMS"
+  },
+  {
+    "name": "poster-foster",
+    "file": "ep07/media/poster-foster.jpg",
+    "provider": "clip",
+    "title": "Still from Design Doha 2026 conversation",
+    "creator": "Design Doha / Qatar Museums",
+    "license": "short excerpt for commentary",
+    "source": "",
+    "label": "VIDEO · DESIGN DOHA / QATAR MUSEUMS"
+  },
+  {
+    "name": "frame-open",
+    "file": "ep07/media/frame-open.jpg",
+    "provider": "clip",
+    "title": "Still from Design Doha 2026 conversation",
+    "creator": "Design Doha / Qatar Museums",
+    "license": "short excerpt for commentary",
+    "source": "",
+    "label": "VIDEO · DESIGN DOHA / QATAR MUSEUMS"
+  },
+  {
+    "name": "portrait-hadid",
+    "file": "ep04/media/portrait-hadid.jpg",
+    "provider": "wikipedia",
+    "title": "Zaha Hadid",
+    "creator": "via Wikipedia",
+    "license": "Wikimedia Commons",
+    "source": "https://en.wikipedia.org/"
+  },
+  {
+    "name": "weaving",
+    "file": "ep06/media/weaving.jpg",
+    "provider": "wikipedia",
+    "title": "Bauhaus weaving workshop",
+    "creator": "via Wikimedia Commons",
+    "license": "see file page",
+    "source": "https://commons.wikimedia.org/",
+    "label": "ARCHIVE · VIA WIKIMEDIA COMMONS"
+  },
+  {
+    "name": "ai-runway",
+    "file": "ep07/media/ai-runway.jpg",
+    "provider": "ai",
+    "title": "A fashion runway: a model in a dramatic sculptural red gown walks a catwalk, row",
+    "creator": "AI visualisation",
+    "license": "Generated (gemini:gemini-3.1-flash-image)",
+    "source": "",
+    "label": "AI-GENERATED IMAGE"
+  },
+  {
+    "name": "ai-trainers",
+    "file": "ep07/media/ai-trainers.jpg",
+    "provider": "ai",
+    "title": "Close-up of a pair of colourful modern running trainers on a wet city pavement a",
+    "creator": "AI visualisation",
+    "license": "Generated (gemini:gemini-3.1-flash-image)",
+    "source": "",
+    "label": "AI-GENERATED IMAGE"
+  },
+  {
+    "name": "ai-handbag",
+    "file": "ep07/media/ai-handbag.jpg",
+    "provider": "ai",
+    "title": "A simple soft red leather tote bag with two plain straps (no lock, no clasp, no ",
+    "creator": "AI visualisation",
+    "license": "Generated (gemini:gemini-3.1-flash-image)",
+    "source": "",
+    "label": "AI-GENERATED IMAGE"
+  },
+  {
+    "name": "ai-city",
+    "file": "ep07/media/ai-city.jpg",
+    "provider": "ai",
+    "title": "Aerial drone photograph of a European city at golden hour: boulevards, a tram li",
+    "creator": "AI visualisation",
+    "license": "Generated (gemini:gemini-3.1-flash-image)",
+    "source": "",
+    "label": "AI-GENERATED IMAGE"
+  },
+  {
+    "name": "ai-dinner",
+    "file": "ep07/media/ai-dinner.jpg",
+    "provider": "ai",
+    "title": "A beautifully plated fine-dining dinner on a table: artful small dishes, glasses",
+    "creator": "AI visualisation",
+    "license": "Generated (gemini:gemini-3.1-flash-image)",
+    "source": "",
+    "label": "AI-GENERATED IMAGE"
+  }
+]

@@ -28,7 +28,12 @@ export const Episode: React.FC<EpisodeProps> = ({ episodeId, timeline, credits =
   // punch-in: a small zoom kick at every beat change keeps the cut energetic
   const sinceBeat = Math.min(...tl.beats.map((b) => (t >= b.start - 0.35 ? t - b.start + 0.35 : Infinity)));
   const cam = { ...baseCam, scale: baseCam.scale * (1 + 0.05 * Math.exp(-Math.max(0, sinceBeat) * 5)) };
-  const actives = activeInserts(ep.inserts, tl, t);
+  // clip beats play their source video full-screen (muted: the beat's audio is the clip's sound)
+  const clipInserts = useMemo(
+    () => ep.beats.filter((b) => b.clip).map((b) => ({ kind: "video" as const, beat: b.id, from: 0, to: 1, src: b.clip!.src, trimStart: b.clip!.from })),
+    [ep],
+  );
+  const actives = activeInserts([...clipInserts, ...(ep.inserts ?? [])], tl, t);
   const shake = shakeAt(actives);
   const veil = veilAt(actives, t);
   // in-world tags hide while a full-frame photo/poster/slate covers the 3D
@@ -195,6 +200,14 @@ export const Episode: React.FC<EpisodeProps> = ({ episodeId, timeline, credits =
       {ep.cta && !cover ? <CtaPill text={ep.cta} t={t} start={tl.beats[tl.beats.length - 1].start + 0.3} /> : null}
       {cover && ep.cover?.style === "hook" && ep.hook ? <HookTitle lines={ep.hook.lines} t={1.5} until={hookUntil} top={ep.hook.top} /> : null}
       {cover && ep.cover && ep.cover.style !== "hook" ? <CoverTitle lines={ep.cover.lines} sub={ep.cover.sub} top={ep.cover.top} channel={`${CHANNEL_NAME} · EP ${String(ep.number).padStart(2, "0")}`} /> : null}
+
+      {/* speaker tag on real clips */}
+      {!cover && beat.clip?.who ? (
+        <div style={{ position: "absolute", left: 60, top: 200, opacity: interpolate(t - tl.beats[bi].start, [0, 0.3], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) }}>
+          <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 40, color: "#FFFFFF", background: "#D8402E", padding: "8px 18px", display: "inline-block", textTransform: "uppercase", letterSpacing: -0.5 }}>{beat.clip.who}</div>
+          {beat.clip.role ? <div style={{ marginTop: 8, fontFamily: MONO, fontSize: 22, letterSpacing: 3, color: "#FFFFFF", textShadow: "0 2px 6px rgba(0,0,0,0.8)", textTransform: "uppercase" }}>{beat.clip.role}</div> : null}
+        </div>
+      ) : null}
 
       {/* channel mark */}
       <div

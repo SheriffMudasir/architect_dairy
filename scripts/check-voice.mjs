@@ -29,6 +29,7 @@ const norm = (s) =>
 
 let problems = 0;
 for (const b of beats) {
+  if (b.clip) continue; // real clips are not narration
   const f = `public/${ep}/audio/${b.id}.wav`;
   if (!fs.existsSync(f)) {
     console.log(`✗ ${b.id}: missing audio`);

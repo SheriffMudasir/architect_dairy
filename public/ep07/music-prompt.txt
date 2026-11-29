@@ -1,0 +1,17 @@
+provider: lyria
+
+Instrumental underscore for a 115-second short architecture documentary: "Is Fashion Design?". No vocals. It sits under a spoken voiceover, so keep it sparse, mid-low register, nothing busy in the speech frequencies.
+
+Instruments: plucked synth ostinato, muted electric bass, light brushed percussion, a few tense string swells. A modern debate-show documentary bed: curious, a little playful, tense on the turns. Key: A minor. Tempo around 104 BPM.
+
+Structure (timestamps):
+- 0s–27s: a sudden tense start, then a playful curious groove.
+- 29s–65s: tension builds: a ticking pulse, a sting on the contradiction.
+- 66s–90s: lighter, warmer, a little laughter in the groove.
+- 91s–115s: rising question, ending unresolved on a held note.
+
+--- model notes ---
+[[A0]]
+[[B1]]
+[[C2]]
+[[D3]]

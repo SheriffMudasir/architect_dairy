@@ -16,6 +16,9 @@ export type Beat = {
   year?: number;
   /** Caption words to highlight in the accent colour (case-insensitive, punctuation ignored). */
   em?: string[];
+  /** A real clip instead of narration: plays public/<ep>/media/<src>.mp4 from..to (seconds) with its own
+   *  sound, full-screen, no captions (it has its own). `text` = what is said (for reference/check). */
+  clip?: { src: string; from: number; to: number; who?: string; role?: string };
   /** Extra silence after this beat, in seconds (e.g. to let viewers type a guess). */
   pause?: number;
 };

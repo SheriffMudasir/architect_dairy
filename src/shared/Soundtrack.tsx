@@ -17,6 +17,8 @@ export const Soundtrack: React.FC<{ tl: Timeline; ep: EpisodeScript }> = ({ tl, 
     const t = f / fps;
     const speaking = tl.beats.some((b) => t > b.start - 0.15 && t < b.end + 0.1);
     let v = speaking ? 0.15 : 0.28;
+    // real clips (talks, interviews): keep the music well under the speech
+    if (tl.beats.some((b, i) => ep.beats[i]?.clip && t > b.start - 0.2 && t < b.end + 0.1)) v = 0.06;
     if (dips.some((d) => t > d.start - 0.5 && t < d.end + 0.3)) v = 0.1;
     const fade = interpolate(t, [0, 0.8, total - 2.5, total], [0, 1, 1, 0], {
       extrapolateLeft: "clamp",

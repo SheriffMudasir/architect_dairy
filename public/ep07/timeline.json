@@ -1,0 +1,933 @@
+{
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.1,
+   "end": 7.12,
+   "audio": "ep07/audio/hook.wav"
+  },
+  {
+   "id": "who",
+   "start": 7.62,
+   "end": 17.905,
+   "audio": "ep07/audio/who.wav"
+  },
+  {
+   "id": "side",
+   "start": 18.405,
+   "end": 27.37,
+   "audio": "ep07/audio/side.wav"
+  },
+  {
+   "id": "claim",
+   "start": 29.37,
+   "end": 38.41,
+   "audio": "ep07/audio/claim.wav"
+  },
+  {
+   "id": "stakes",
+   "start": 38.91,
+   "end": 45.449,
+   "audio": "ep07/audio/stakes.wav"
+  },
+  {
+   "id": "logic",
+   "start": 45.949,
+   "end": 55.206,
+   "audio": "ep07/audio/logic.wav"
+  },
+  {
+   "id": "everything",
+   "start": 55.706,
+   "end": 59.956,
+   "audio": "ep07/audio/everything.wav"
+  },
+  {
+   "id": "wait",
+   "start": 60.456,
+   "end": 65.187,
+   "audio": "ep07/audio/wait.wav"
+  },
+  {
+   "id": "her",
+   "start": 65.687,
+   "end": 72.761,
+   "audio": "ep07/audio/her.wav"
+  },
+  {
+   "id": "food",
+   "start": 73.261,
+   "end": 75.211,
+   "audio": "ep07/audio/food.wav"
+  },
+  {
+   "id": "callout",
+   "start": 75.711,
+   "end": 82.051,
+   "audio": "ep07/audio/callout.wav"
+  },
+  {
+   "id": "boundless",
+   "start": 82.551,
+   "end": 90.251,
+   "audio": "ep07/audio/boundless.wav"
+  },
+  {
+   "id": "backdown",
+   "start": 90.751,
+   "end": 96.949,
+   "audio": "ep07/audio/backdown.wav"
+  },
+  {
+   "id": "harder",
+   "start": 97.449,
+   "end": 107.769,
+   "audio": "ep07/audio/harder.wav"
+  },
+  {
+   "id": "settle",
+   "start": 108.269,
+   "end": 113.968,
+   "audio": "ep07/audio/settle.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "That's",
+   "startMs": 7620,
+   "endMs": 7888
+  },
+  {
+   "text": " Sheikha",
+   "startMs": 7888,
+   "endMs": 8354
+  },
+  {
+   "text": " Al",
+   "startMs": 8354,
+   "endMs": 8622
+  },
+  {
+   "text": " Mayassa,",
+   "startMs": 8622,
+   "endMs": 9088
+  },
+  {
+   "text": " once",
+   "startMs": 9366,
+   "endMs": 9659
+  },
+  {
+   "text": " ranked",
+   "startMs": 9659,
+   "endMs": 10053
+  },
+  {
+   "text": " the",
+   "startMs": 10053,
+   "endMs": 10279
+  },
+  {
+   "text": " most",
+   "startMs": 10279,
+   "endMs": 10506
+  },
+  {
+   "text": " powerful",
+   "startMs": 10506,
+   "endMs": 11067
+  },
+  {
+   "text": " person",
+   "startMs": 11067,
+   "endMs": 11461
+  },
+  {
+   "text": " in",
+   "startMs": 11461,
+   "endMs": 11688
+  },
+  {
+   "text": " the",
+   "startMs": 11688,
+   "endMs": 11914
+  },
+  {
+   "text": " art",
+   "startMs": 11914,
+   "endMs": 12140
+  },
+  {
+   "text": " world.",
+   "startMs": 12140,
+   "endMs": 12367
+  },
+  {
+   "text": " The",
+   "startMs": 12738,
+   "endMs": 12971
+  },
+  {
+   "text": " man",
+   "startMs": 12971,
+   "endMs": 13204
+  },
+  {
+   "text": " she's",
+   "startMs": 13204,
+   "endMs": 13437
+  },
+  {
+   "text": " challenging:",
+   "startMs": 13437,
+   "endMs": 14015
+  },
+  {
+   "text": " Norman",
+   "startMs": 14250,
+   "endMs": 14696
+  },
+  {
+   "text": " Foster,",
+   "startMs": 14696,
+   "endMs": 15143
+  },
+  {
+   "text": " architect",
+   "startMs": 15520,
+   "endMs": 16142
+  },
+  {
+   "text": " of",
+   "startMs": 16142,
+   "endMs": 16392
+  },
+  {
+   "text": " the",
+   "startMs": 16392,
+   "endMs": 16643
+  },
+  {
+   "text": " Gherkin",
+   "startMs": 16643,
+   "endMs": 17079
+  },
+  {
+   "text": " and",
+   "startMs": 17079,
+   "endMs": 17329
+  },
+  {
+   "text": " Apple",
+   "startMs": 17329,
+   "endMs": 17654
+  },
+  {
+   "text": " Park.",
+   "startMs": 17654,
+   "endMs": 17905
+  },
+  {
+   "text": " His",
+   "startMs": 18405,
+   "endMs": 18738
+  },
+  {
+   "text": " claim?",
+   "startMs": 18738,
+   "endMs": 19072
+  },
+  {
+   "text": " Fashion",
+   "startMs": 19366,
+   "endMs": 20186
+  },
+  {
+   "text": " isn't",
+   "startMs": 20186,
+   "endMs": 20657
+  },
+  {
+   "text": " design.",
+   "startMs": 20657,
+   "endMs": 21477
+  },
+  {
+   "text": " Before",
+   "startMs": 21903,
+   "endMs": 22325
+  },
+  {
+   "text": " you",
+   "startMs": 22325,
+   "endMs": 22532
+  },
+  {
+   "text": " hear",
+   "startMs": 22532,
+   "endMs": 22738
+  },
+  {
+   "text": " him",
+   "startMs": 22738,
+   "endMs": 22945
+  },
+  {
+   "text": " out,",
+   "startMs": 22945,
+   "endMs": 23152
+  },
+  {
+   "text": " pick",
+   "startMs": 23394,
+   "endMs": 23589
+  },
+  {
+   "text": " a",
+   "startMs": 23589,
+   "endMs": 23784
+  },
+  {
+   "text": " side.",
+   "startMs": 23784,
+   "endMs": 24037
+  },
+  {
+   "text": " Team",
+   "startMs": 24398,
+   "endMs": 24675
+  },
+  {
+   "text": " Foster,",
+   "startMs": 24675,
+   "endMs": 25158
+  },
+  {
+   "text": " or",
+   "startMs": 25359,
+   "endMs": 25614
+  },
+  {
+   "text": " Team",
+   "startMs": 25614,
+   "endMs": 25868
+  },
+  {
+   "text": " Mayassa?",
+   "startMs": 25868,
+   "endMs": 26311
+  },
+  {
+   "text": " Comment",
+   "startMs": 26699,
+   "endMs": 27125
+  },
+  {
+   "text": " it.",
+   "startMs": 27125,
+   "endMs": 27370
+  },
+  {
+   "text": " Think",
+   "startMs": 38910,
+   "endMs": 39077
+  },
+  {
+   "text": " about",
+   "startMs": 39077,
+   "endMs": 39368
+  },
+  {
+   "text": " it.",
+   "startMs": 39368,
+   "endMs": 39535
+  },
+  {
+   "text": " The",
+   "startMs": 39913,
+   "endMs": 40201
+  },
+  {
+   "text": " dress",
+   "startMs": 40201,
+   "endMs": 40489
+  },
+  {
+   "text": " on",
+   "startMs": 40489,
+   "endMs": 40777
+  },
+  {
+   "text": " the",
+   "startMs": 40777,
+   "endMs": 41065
+  },
+  {
+   "text": " runway.",
+   "startMs": 41065,
+   "endMs": 41567
+  },
+  {
+   "text": " The",
+   "startMs": 41567,
+   "endMs": 41775
+  },
+  {
+   "text": " trainers",
+   "startMs": 41775,
+   "endMs": 42139
+  },
+  {
+   "text": " on",
+   "startMs": 42139,
+   "endMs": 42347
+  },
+  {
+   "text": " your",
+   "startMs": 42347,
+   "endMs": 42556
+  },
+  {
+   "text": " feet.",
+   "startMs": 42556,
+   "endMs": 42765
+  },
+  {
+   "text": " The",
+   "startMs": 42929,
+   "endMs": 43142
+  },
+  {
+   "text": " bag",
+   "startMs": 43142,
+   "endMs": 43355
+  },
+  {
+   "text": " on",
+   "startMs": 43355,
+   "endMs": 43568
+  },
+  {
+   "text": " your",
+   "startMs": 43568,
+   "endMs": 43781
+  },
+  {
+   "text": " arm.",
+   "startMs": 43781,
+   "endMs": 43995
+  },
+  {
+   "text": " Not",
+   "startMs": 44688,
+   "endMs": 44966
+  },
+  {
+   "text": " design?",
+   "startMs": 44966,
+   "endMs": 45449
+  },
+  {
+   "text": " Here's",
+   "startMs": 45949,
+   "endMs": 46340
+  },
+  {
+   "text": " his",
+   "startMs": 46340,
+   "endMs": 46564
+  },
+  {
+   "text": " logic.",
+   "startMs": 46564,
+   "endMs": 46955
+  },
+  {
+   "text": " For",
+   "startMs": 47200,
+   "endMs": 47525
+  },
+  {
+   "text": " Foster,",
+   "startMs": 47525,
+   "endMs": 48091
+  },
+  {
+   "text": " design",
+   "startMs": 48091,
+   "endMs": 48777
+  },
+  {
+   "text": " isn't",
+   "startMs": 48777,
+   "endMs": 49171
+  },
+  {
+   "text": " style.",
+   "startMs": 49171,
+   "endMs": 49681
+  },
+  {
+   "text": " It's",
+   "startMs": 49994,
+   "endMs": 50286
+  },
+  {
+   "text": " the",
+   "startMs": 50286,
+   "endMs": 50578
+  },
+  {
+   "text": " decisions",
+   "startMs": 50578,
+   "endMs": 51302
+  },
+  {
+   "text": " that",
+   "startMs": 51302,
+   "endMs": 51594
+  },
+  {
+   "text": " shape",
+   "startMs": 51594,
+   "endMs": 51973
+  },
+  {
+   "text": " how",
+   "startMs": 51973,
+   "endMs": 52265
+  },
+  {
+   "text": " we",
+   "startMs": 52265,
+   "endMs": 52557
+  },
+  {
+   "text": " live:",
+   "startMs": 52557,
+   "endMs": 52935
+  },
+  {
+   "text": " our",
+   "startMs": 52935,
+   "endMs": 53227
+  },
+  {
+   "text": " streets,",
+   "startMs": 53227,
+   "endMs": 53519
+  },
+  {
+   "text": " our",
+   "startMs": 53519,
+   "endMs": 53767
+  },
+  {
+   "text": " cities,",
+   "startMs": 53767,
+   "endMs": 54198
+  },
+  {
+   "text": " our",
+   "startMs": 54457,
+   "endMs": 54704
+  },
+  {
+   "text": " future.",
+   "startMs": 54704,
+   "endMs": 55206
+  },
+  {
+   "text": " Wait.",
+   "startMs": 60456,
+   "endMs": 60893
+  },
+  {
+   "text": " If",
+   "startMs": 61249,
+   "endMs": 61500
+  },
+  {
+   "text": " everything",
+   "startMs": 61500,
+   "endMs": 62307
+  },
+  {
+   "text": " is",
+   "startMs": 62307,
+   "endMs": 62557
+  },
+  {
+   "text": " designed,",
+   "startMs": 62557,
+   "endMs": 63179
+  },
+  {
+   "text": " how",
+   "startMs": 63475,
+   "endMs": 63773
+  },
+  {
+   "text": " can",
+   "startMs": 63773,
+   "endMs": 64071
+  },
+  {
+   "text": " fashion",
+   "startMs": 64071,
+   "endMs": 64590
+  },
+  {
+   "text": " not",
+   "startMs": 64590,
+   "endMs": 64889
+  },
+  {
+   "text": " be?",
+   "startMs": 64889,
+   "endMs": 65187
+  },
+  {
+   "text": " Her",
+   "startMs": 65687,
+   "endMs": 66162
+  },
+  {
+   "text": " answer:",
+   "startMs": 66162,
+   "endMs": 66989
+  },
+  {
+   "text": " design",
+   "startMs": 67272,
+   "endMs": 67648
+  },
+  {
+   "text": " is",
+   "startMs": 67648,
+   "endMs": 67864
+  },
+  {
+   "text": " how",
+   "startMs": 67864,
+   "endMs": 68080
+  },
+  {
+   "text": " we",
+   "startMs": 68080,
+   "endMs": 68297
+  },
+  {
+   "text": " experience",
+   "startMs": 68297,
+   "endMs": 68897
+  },
+  {
+   "text": " the",
+   "startMs": 68897,
+   "endMs": 69113
+  },
+  {
+   "text": " world.",
+   "startMs": 69113,
+   "endMs": 69329
+  },
+  {
+   "text": " Spaces,",
+   "startMs": 69754,
+   "endMs": 70479
+  },
+  {
+   "text": " moments,",
+   "startMs": 70479,
+   "endMs": 71204
+  },
+  {
+   "text": " even",
+   "startMs": 71204,
+   "endMs": 71928
+  },
+  {
+   "text": " a",
+   "startMs": 71928,
+   "endMs": 72345
+  },
+  {
+   "text": " meal.",
+   "startMs": 72345,
+   "endMs": 72761
+  },
+  {
+   "text": " So",
+   "startMs": 90751,
+   "endMs": 91137
+  },
+  {
+   "text": " did",
+   "startMs": 91137,
+   "endMs": 91523
+  },
+  {
+   "text": " Foster",
+   "startMs": 91523,
+   "endMs": 92196
+  },
+  {
+   "text": " back",
+   "startMs": 92196,
+   "endMs": 92582
+  },
+  {
+   "text": " down?",
+   "startMs": 92582,
+   "endMs": 92968
+  },
+  {
+   "text": " Or",
+   "startMs": 93193,
+   "endMs": 93506
+  },
+  {
+   "text": " did",
+   "startMs": 93506,
+   "endMs": 93818
+  },
+  {
+   "text": " she",
+   "startMs": 93818,
+   "endMs": 94131
+  },
+  {
+   "text": " miss",
+   "startMs": 94131,
+   "endMs": 94444
+  },
+  {
+   "text": " his",
+   "startMs": 94444,
+   "endMs": 94756
+  },
+  {
+   "text": " point?",
+   "startMs": 94756,
+   "endMs": 95069
+  },
+  {
+   "text": " Comment",
+   "startMs": 95847,
+   "endMs": 96252
+  },
+  {
+   "text": " what",
+   "startMs": 96252,
+   "endMs": 96484
+  },
+  {
+   "text": " you",
+   "startMs": 96484,
+   "endMs": 96717
+  },
+  {
+   "text": " think.",
+   "startMs": 96717,
+   "endMs": 96949
+  },
+  {
+   "text": " Here's",
+   "startMs": 97449,
+   "endMs": 97750
+  },
+  {
+   "text": " what",
+   "startMs": 97750,
+   "endMs": 97924
+  },
+  {
+   "text": " makes",
+   "startMs": 97924,
+   "endMs": 98225
+  },
+  {
+   "text": " it",
+   "startMs": 98225,
+   "endMs": 98398
+  },
+  {
+   "text": " harder.",
+   "startMs": 98398,
+   "endMs": 98700
+  },
+  {
+   "text": " Zaha",
+   "startMs": 99160,
+   "endMs": 99820
+  },
+  {
+   "text": " Hadid,",
+   "startMs": 99820,
+   "endMs": 100481
+  },
+  {
+   "text": " an",
+   "startMs": 100694,
+   "endMs": 100972
+  },
+  {
+   "text": " architect,",
+   "startMs": 100972,
+   "endMs": 101662
+  },
+  {
+   "text": " designed",
+   "startMs": 101662,
+   "endMs": 102584
+  },
+  {
+   "text": " shoes.",
+   "startMs": 102584,
+   "endMs": 102955
+  },
+  {
+   "text": " A",
+   "startMs": 103281,
+   "endMs": 103462
+  },
+  {
+   "text": " century",
+   "startMs": 103462,
+   "endMs": 103912
+  },
+  {
+   "text": " ago,",
+   "startMs": 103912,
+   "endMs": 104227
+  },
+  {
+   "text": " the",
+   "startMs": 104395,
+   "endMs": 104650
+  },
+  {
+   "text": " Bauhaus",
+   "startMs": 104650,
+   "endMs": 105092
+  },
+  {
+   "text": " put",
+   "startMs": 105092,
+   "endMs": 105347
+  },
+  {
+   "text": " weavers",
+   "startMs": 105347,
+   "endMs": 105790
+  },
+  {
+   "text": " and",
+   "startMs": 105790,
+   "endMs": 106044
+  },
+  {
+   "text": " architects",
+   "startMs": 106044,
+   "endMs": 106676
+  },
+  {
+   "text": " in",
+   "startMs": 106676,
+   "endMs": 106930
+  },
+  {
+   "text": " the",
+   "startMs": 106930,
+   "endMs": 107185
+  },
+  {
+   "text": " same",
+   "startMs": 107185,
+   "endMs": 107514
+  },
+  {
+   "text": " school.",
+   "startMs": 107514,
+   "endMs": 107769
+  },
+  {
+   "text": " So",
+   "startMs": 108269,
+   "endMs": 108340
+  },
+  {
+   "text": " settle",
+   "startMs": 108340,
+   "endMs": 108431
+  },
+  {
+   "text": " it.",
+   "startMs": 108431,
+   "endMs": 108502
+  },
+  {
+   "text": " Is",
+   "startMs": 108937,
+   "endMs": 109420
+  },
+  {
+   "text": " fashion",
+   "startMs": 109420,
+   "endMs": 110262
+  },
+  {
+   "text": " design?",
+   "startMs": 110262,
+   "endMs": 111103
+  },
+  {
+   "text": " Yes",
+   "startMs": 111508,
+   "endMs": 111697
+  },
+  {
+   "text": " or",
+   "startMs": 111697,
+   "endMs": 111885
+  },
+  {
+   "text": " no.",
+   "startMs": 111885,
+   "endMs": 112074
+  },
+  {
+   "text": " And",
+   "startMs": 112450,
+   "endMs": 112666
+  },
+  {
+   "text": " tag",
+   "startMs": 112666,
+   "endMs": 112882
+  },
+  {
+   "text": " the",
+   "startMs": 112882,
+   "endMs": 113097
+  },
+  {
+   "text": " friend",
+   "startMs": 113097,
+   "endMs": 113313
+  },
+  {
+   "text": " who'll",
+   "startMs": 113313,
+   "endMs": 113529
+  },
+  {
+   "text": " disagree.",
+   "startMs": 113529,
+   "endMs": 113968
+  }
+ ],
+ "total": 114.968,
+ "music": "ep07/music.wav"
+}

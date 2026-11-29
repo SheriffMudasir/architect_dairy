@@ -1,0 +1,42 @@
+{
+  "ai-runway": {
+    "hash": "e1c8e2de3494",
+    "kind": "image",
+    "model": "gemini:gemini-3.1-flash-image",
+    "prompt": "A fashion runway: a model in a dramatic sculptural red gown walks a catwalk, rows of spectators in the dark and camera flashes, spotlight on the model\n\nStyle: photorealistic cinematic still, shot on a full-frame camera with a 50mm lens, shallow depth of field, dramatic moody lighting with warm highlights and deep shadows, rich colour grade, subtle film grain, vertical 9:16 composition, no text, no lettering, no logos, no brand names, no recognisable trademarks\nVertical 9:16 frame. No text, no captions, no logos, no watermarks.",
+    "tokens": 1551,
+    "at": "2026-11-29T02:53:07.971Z"
+  },
+  "ai-trainers": {
+    "hash": "14dd70e88d0d",
+    "kind": "image",
+    "model": "gemini:gemini-3.1-flash-image",
+    "prompt": "Close-up of a pair of colourful modern running trainers on a wet city pavement at night, neon reflections, laces and stitching visible, dynamic low angle; plain unbranded shoes with no logos, no stripes, no swoosh, no marks\n\nStyle: photorealistic cinematic still, shot on a full-frame camera with a 50mm lens, shallow depth of field, dramatic moody lighting with warm highlights and deep shadows, rich colour grade, subtle film grain, vertical 9:16 composition, no text, no lettering, no logos, no brand names, no recognisable trademarks\nVertical 9:16 frame. No text, no captions, no logos, no watermarks.",
+    "tokens": 1548,
+    "at": "2026-11-29T02:53:15.378Z"
+  },
+  "ai-handbag": {
+    "hash": "48c800ac085a",
+    "kind": "image",
+    "model": "gemini:gemini-3.1-flash-image",
+    "prompt": "A simple soft red leather tote bag with two plain straps (no lock, no clasp, no hardware) hanging from a woman's arm in a city street at golden hour, face out of frame, plain shopfronts with no signs, no words, no letters anywhere\n\nStyle: photorealistic cinematic still, shot on a full-frame camera with a 50mm lens, shallow depth of field, dramatic moody lighting with warm highlights and deep shadows, rich colour grade, subtle film grain, vertical 9:16 composition, no text, no lettering, no logos, no brand names, no recognisable trademarks\nVertical 9:16 frame. No text, no captions, no logos, no watermarks.",
+    "tokens": 1559,
+    "at": "2026-11-29T02:53:22.126Z"
+  },
+  "ai-city": {
+    "hash": "0e61592bb648",
+    "kind": "image",
+    "model": "gemini:gemini-3.1-flash-image",
+    "prompt": "Aerial drone photograph of a European city at golden hour: boulevards, a tram line, a park, bridges over a river, towers, people in the streets\n\nStyle: photorealistic cinematic still, shot on a full-frame camera with a 50mm lens, shallow depth of field, dramatic moody lighting with warm highlights and deep shadows, rich colour grade, subtle film grain, vertical 9:16 composition, no text, no lettering, no logos, no brand names, no recognisable trademarks\nVertical 9:16 frame. No text, no captions, no logos, no watermarks.",
+    "tokens": 1568,
+    "at": "2026-11-29T02:53:30.995Z"
+  },
+  "ai-dinner": {
+    "hash": "946b3329fda7",
+    "kind": "image",
+    "model": "gemini:gemini-3.1-flash-image",
+    "prompt": "A beautifully plated fine-dining dinner on a table: artful small dishes, glasses, a carefully arranged centrepiece, warm candle light in an elegant restaurant, three-quarter view\n\nStyle: photorealistic cinematic still, shot on a full-frame camera with a 50mm lens, shallow depth of field, dramatic moody lighting with warm highlights and deep shadows, rich colour grade, subtle film grain, vertical 9:16 composition, no text, no lettering, no logos, no brand names, no recognisable trademarks\nVertical 9:16 frame. No text, no captions, no logos, no watermarks.",
+    "tokens": 1573,
+    "at": "2026-11-29T02:53:38.830Z"
+  }
+}
