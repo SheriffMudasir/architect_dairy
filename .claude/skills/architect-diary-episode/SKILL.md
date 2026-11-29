@@ -1,6 +1,6 @@
 ---
 name: architect-diary-episode
-description: Produce an Architect Diary episode end to end — a 90–120 s vertical (1080×1920) architecture documentary with isometric low-poly models, word-timed captions, a designed Gemini narrator voice, a Lyria score and SFX. Use when the user asks for a new episode, a video about a building/architect/unbuilt project, or to revise, re-voice, re-score or re-render an existing episode in this repo.
+description: Produce an Architect Diary episode end to end — a 90–120 s vertical (1080×1920) architecture story documentary built to drive comments: cinematic full-bleed look (archive photos, posters, flash words, AI images), real interview/talk clips, isometric 3D, word-timed captions, a designed Gemini narrator voice, a Lyria score and SFX. Use when the user asks for a new episode, a video about a building/architect/unbuilt project, or to revise, re-voice, re-score or re-render an existing episode in this repo.
 ---
 
 # Architect Diary — episode workflow
@@ -99,6 +99,16 @@ npm run media -- epNN get <openverse-id> <short-name>       # -> public/epNN/med
   ```bash
   S=/tmp/…/scratchpad/m; mkdir -p $S; i=0; for f in public/epNN/media/*.jpg; do ffmpeg -v error -y -i $f -vf "scale=300:300:force_original_aspect_ratio=decrease,pad=300:300:(ow-iw)/2:(oh-ih)/2:white,drawtext=text='$i':x=4:y=4:fontsize=18:fontcolor=red" $S/$(printf %02d $i).png; i=$((i+1)); done; ffmpeg -v error -y -pattern_type glob -i "$S/*.png" -vf tile=6x2 $S/sheet.jpg
   ```
+- **When you can't get a picture, ask the user for it** (they prefer this): list exactly which
+  images you need, with Commons/Flickr links where you know them. In this sandbox Wikimedia
+  downloads are blocked (429) and Openverse throttles for hours after a burst — don't wait on it.
+  User-supplied images: convert with ffmpeg into `public/epNN/media/<name>.jpg` and add a
+  `credits.json` entry by hand (`creator`, `license`, and an on-screen `label`, e.g.
+  `"ARCHIVE · VIA WIKIMEDIA COMMONS"`). Flag late-life portraits and © watermarks (likely still in
+  copyright) and remind the user to check each file page before posting.
+- Images that arrive **mid-turn** (while a command is running) are visible but not saved to disk —
+  ask the user to resend them as a new message.
+- Small images (< 600 px): never full-bleed — use `layout: "wide"` (landscape) or a `poster` (people).
 - People without a usable photo get a type-only name card (initials monogram) — fine.
 - Delete unused downloads and their `credits.json` entries. Credits shown in-video
   (each photo's credit line + the end card) are generated from `credits.json`, so
@@ -111,7 +121,10 @@ npm run media -- epNN get <openverse-id> <short-name>       # -> public/epNN/med
 |---|---|---|---|---|
 | 01 | 1:42 | 1,559 | 31 s | explainer |
 | 02 | 2:02 | 548 | — | skip rate 68%; 100% → ~25% in 5 s (opened on blank paper) |
-| 04 | 2:00 | 3,626 | **1m 8s (~57%)** | story/legal fight; 36 shares, 27 saves, 3 reposts, **1 comment**; 12 profile visits → 6 follows; 88% from Reels tab |
+| 04 | 2:00 | 4,420 | **1m 8s (~57%)** | story/legal fight; 36 shares, 27 saves, 3 reposts, **1 comment**; 12 profile visits → 6 follows; 88% from Reels tab |
+| 05 | 1:47 | 1,532 | — | Kéré; **~50% gone by 3 s** (statement hook "FIRST AFRICAN PRITZKER WINNER", unknown face to US/UK); 2 shares, 14 saves, 3 comments (rate 0.3%, "higher"), 2 follows |
+| 06 | 2:04 | ? | ? | Bauhaus — first cinematic-look episode (posters, flash words, paper-craft AI) |
+| 07 | 1:55 | ? | ? | "Is fashion design?" — first real-clip episode + full comment engineering (the test) |
 
 Ep04 retention: 100% → ~70% by 3 s → ~55% by 15 s, then **flat ~50% to 1:40**, 28% at 2:00.
 Lessons: **story format (people + conflict + money + twist) holds viewers; length is not the
@@ -132,14 +145,22 @@ quick fact. Never pad — every beat must move the story.
   sits **below the face** (≈ 980–1000 for a portrait). Narration starts at 0.1 s with a hit.
 - Re-hook every ~10–15 s ("But…", "Then…", a new date stamp).
 
-**Comments** (our weakest metric — plan them, don't hope for them):
-- `prompts`: one mid-video guess before a reveal ("Comment your guess before the reveal") with
-  `pause: ~2` seconds on that beat — people comment before they know the answer.
-- `cta`: an easy, one-word or binary question at the end ("Mud or concrete? Comment one word").
-  Avoid abstract questions; opinion/experience questions suit this older audience.
-- Sometimes a share prompt instead ("Send this to an architect who'd disagree") — sharing is
-  what this audience already does.
-- Give the user a pinned comment to post ("Did you guess the roof? 👀").
+**Comment engineering** (our weakest metric — every script must plan these, by timestamp):
+1. **Pick a side early (~10–15 s)**, *before* the answer: "Team Foster or Team Mayassa? Comment it."
+   → `prompts: [{ beat, text, from, untilBeat }]` + `pause: ~1.5` on that beat. One-word comments
+   are the easiest to leave.
+2. **A contradiction to catch / a guess before a reveal** — "If everything is designed, how can
+   fashion not be?"; Kandinsky's colour test with a `pause: ~2` before the answer.
+3. **A second argument mid-video** that splits the audience again ("Did he back down, or did she
+   miss his point?").
+4. **Binary CTA + tag** at the end (`cta`): "Is fashion design? YES or NO" / "…and tag the friend
+   who'll disagree." Never an abstract question.
+- **Steelman both sides; the narrator never picks a winner** (a settled argument gets no comments).
+- Posting playbook to give the user every time: upload the cover; caption ends with the question;
+  **a pinned comment where the user takes a playful side** ("I'm Team Mayassa. Change my mind 👇");
+  reply to every comment in the first hour with a question back; a Story with a poll sticker
+  linking to the Reel; tag the people/organisations featured.
+- A "follow" reason: name a series ("Architecture's Dark Secrets, Part 1") and tease the next episode.
 
 **Loop + cover**:
 - Loop ending: the last beat returns to the opening image/face; `endCard: false`.
@@ -151,8 +172,26 @@ quick fact. Never pad — every beat must move the story.
 **Topics** that fit: people + conflict + money + a twist (estates, lawsuits, rivalries, underdogs,
 "never built", disasters). Lean into where the viewers are: UK, US, the Gulf, India, Africa.
 
+**Why ep05 lost two thirds of the reach of ep04:** the first 3 s. A *question* about a famous name
+("WHO OWNS ZAHA HADID?") opens a curiosity gap; a *statement* about someone the audience doesn't
+know ("FIRST AFRICAN PRITZKER WINNER") reads like a tribute post. Admirable ≠ shareable.
+**Target audience: US, UK, Europe** (user's decision).
+
+**Topic gate (stage 0)** — score every idea before research; go ahead only at ≥ 5/6:
+1. a name/place the US/UK/EU audience already knows
+2. a conflict with two sides (lawsuit, feud, scandal, rivalry, a public challenge)
+3. a shocking number or a twist
+4. it can open as a **question**, not a statement
+5. people will want to send it to someone ("you won't believe…")
+6. a debate at the end people can take sides on
+Show the user 3–6 scored options with a one-line hook each and a recommendation.
+
+**Hook lab (stage 1)** — write ~5 hook variants (question / villain / number / "everyone's wrong" /
+forbidden), pick the best with the user. Hook text = 2 lines ≤ 22 chars, a question or a
+confrontation ("SHE CHALLENGED FOSTER / TO HIS FACE", "THE NAZIS SHUT IT / WHY IS IT EVERYWHERE?").
+
 After posting, ask for Reel insights (retention graph, avg watch time, shares/saves/comments,
-audience) and add a row to the table above.
+follows, audience) and add a row to the table above.
 
 ## 3. Script (`src/epNN/script.ts`)
 
@@ -181,6 +220,47 @@ Rules:
 
 Show the user the script (beats as a numbered list) before voicing if they want to
 review; otherwise proceed — they can request changes after the animatic.
+
+## 3b. The cinematic look (`look: "cinematic"`) — default from ep06 on
+
+Learned from a reference reel the user liked: the frame is never empty, a cut or visible motion
+every 2–4 s, one-word flash cards for rhythm, "how it was made" assembly, real faces, small quiet
+type. `look: "cinematic"` on the script gives: dark base + film grain + vignette, no headline /
+label / year bar, hard cuts (no paper wipes), white captions, in-world tags hidden whenever a
+full-frame insert covers the 3D. Full-frame media that runs to `to: 1` holds through the pause
+into the next beat (no bare-3D flashes between beats). Inserts (`src/shared/Cine.tsx`):
+
+| kind | use | notes |
+|---|---|---|
+| `poster` | every person, first mention | mono cut-out portrait + halftone on a red/yellow/blue block with a big circle/square/triangle; `name` (≤ 14 chars stays large), `role`; hides low-res archive photos |
+| `flash` | rhythm + the twist word | full-screen one-word card for ~0.55 s, lands on the spoken word via `atWord`; `tone` light/dark/red/yellow/blue; 1–2 per beat max |
+| `mark` | point at something in a photo | hand-drawn `circle` / `arrow` / `underline` in frame px (1080×1920) + `label`; check placement in stills |
+| `shapes` | quiz/guess moments | three outlined shapes with "?", filled at `revealAt` |
+| `chapter` | act changes | big number + title on a colour block, 1.1 s |
+| `photo layout:"wide"` | small/landscape archive photos | full-width print over a blurred copy of itself |
+
+Rules: every second of the frame is filled — plan 2–4 images per beat; 3D only for the one
+mechanism/assembly moment (pick a yaw where the signature face — e.g. a glass curtain wall —
+faces camera; test 3–4 yaws in stills). Captions stay at y≈1470; poster names sit above them.
+
+## 3c. Real clips (talks, interviews) — `clip` beats
+
+A beat with `clip: { src, from, to, who?, role? }` plays `public/epNN/media/<src>.mp4` from..to
+full-screen with **its own sound** instead of narration: `npm run voice` cuts and loudness-matches
+the audio (no TTS), captions switch off for it (clips usually carry burned-in subtitles), music
+ducks to 0.06, a speaker tag shows `who` / `role`. `text` = what is said (reference only;
+`check-voice` skips clip beats).
+- Finding cut points: transcribe the source in timed chunks (scripts/providers/transcribe.mjs
+  via a small node script), `ffmpeg … -af silencedetect=noise=-32dB:d=0.25` for pauses, then
+  **re-transcribe each exact cut** and adjust until it starts and ends on whole words.
+- Rights: short excerpts inside our own commentary (each ≤ ~8 s, ≤ ~35% of the runtime), credited
+  on screen (`credits.json` `label`, e.g. "VIDEO · DESIGN DOHA / QATAR MUSEUMS") and tagged in the
+  caption. Tell the user the risk (Instagram rights matching can flag/mute) and get their OK.
+- Posters can be cropped from clip frames (`ffmpeg -ss T -i talk.mp4 -frames:v 1 -vf crop=…`).
+- Open on a clip of the person's real face (frame 0) with the hook text above their head
+  (`hook.top` ≈ 300 when the face is mid-frame) and loop back to that frame at the end.
+- Get the facts around the clip right (e.g. Sheikha Al Mayassa is the Emir's *sister*, not
+  daughter) and represent what each speaker meant fairly.
 
 ## 4. Storyboard + models (`src/epNN/world.ts`, `src/iso/models.ts`)
 
@@ -217,6 +297,17 @@ Declare in `script.ts` → `generate: { style, subjects, images[], videos[] }` (
   cross-dissolve/morph — cut it with `trimStart` on the video insert instead of paying for a redo.
 - AI media is credited automatically as "AI visualisation"; keep a small on-screen note in the outro.
   Never generate depictions of real tragedies/violence; use the 3D engine for those beats.
+- **Two image styles — ask the user which per episode** (they approved AI images "for scenes
+  that can't be photographed"):
+  - *paper-craft diorama* (history, reconstructions — ep06 Bauhaus): layered cut paper, warm
+    studio light, Bauhaus accents; on-screen label `ILLUSTRATION · AI`.
+  - *photoreal cinematic* (modern/glamorous topics — ep07; the user rejected paper-craft there):
+    full-frame camera, shallow depth of field, moody grade; label `AI-GENERATED IMAGE`.
+  Set the label with `credits.json` → `label` on every `ai-*` entry.
+- Check every output for: **anachronisms** (ep06's 1933 raid first came out with modern police
+  cars), **garbled text/signs**, **logos and brand look-alikes / trade dress** (a swoosh-like
+  trainer, a Birkin-like bag) — regenerate with explicit "no logos / plain / no clasp" wording.
+- Real buildings and real people = real photos, never AI.
 - Everything else (explanations) = 3D engine + stock photos + motion graphics.
 
 ## 4b. Inserts — the motion-graphics layer (`inserts` in script.ts)
@@ -234,6 +325,8 @@ Alternate 3D shots with inserts; each beat should have at most two inserts. Voca
 | `stamp` | the break ("SCRAPPED", "CANCELLED", "DEMOLISHED") | slams in with camera shake + thud |
 | `quote` | a critic's line / nickname | big type, only sourced quotes |
 
+Cinematic-look inserts (`poster`, `flash`, `mark`, `shapes`, `chapter`, `photo` `wide`): see 3b.
+
 The world dims behind cards/numbers/quotes automatically, and in-world tags fade.
 Keep the 3D build moments (a building rising, a ghost dropping) free of cards.
 
@@ -243,6 +336,9 @@ Keep the 3D build moments (a building rising, a ghost dropping) free of cards.
 npm run stills -- epNN /tmp/…/scratchpad/sN beats      # 50% + 90% of every beat
 ffmpeg -v error -y -pattern_type glob -i '/tmp/…/sN/*.png' -vf "scale=270:-1,tile=7x4" /tmp/…/sN/sheet.jpg
 ```
+
+Before the full render of a new look or format, render the first ~25 s
+(`npx remotion render <Id> out/epNN-preview.mp4 --frames=0-764`) and send it to the user.
 
 Read the contact sheet, then full-size frames of anything suspicious. Check:
 overlapping tags, tags off-frame, subject too small, empty frames, caption wrapping,
@@ -282,6 +378,9 @@ loudness curve should follow the plan:
 ```bash
 ffmpeg -v error -i public/epNN/music.wav -af "asetnsamples=n=144000,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level:file=-" -f null - | grep RMS | awk -F= '{printf "%d:%.0f ", (NR-1)*3, $NF}'
 ```
+
+Lyria returns at most ~120 s and often a few seconds short: stretch it to the episode length
+(`ffmpeg -i music.wav -filter:a "atempo=<music_len/episode_len>" …`, keep the ratio ≥ 0.93).
 
 Mix lives in `src/shared/Soundtrack.tsx`: voice at full level, music 0.2 under speech /
 0.3 in gaps / 0.1 on `dips`, fades at both ends.
@@ -341,5 +440,10 @@ if channel name, voice ids or keys leak). Rebuild after improving the pipeline.
   for non-monotonic `startMs`.
 - Overlapping cost tags → put tags beside bars with `align`.
 - Dense city stealing focus → city fades with distance; keep it at ≤ 0.95 opacity.
+- `npm run media` needs the episode id first (`media -- epNN search …`).
+- `npm run stills -- epNN <dir> …`: a directory or argument starting with `-` is read as a flag.
+- Voice ran long (ep06 135 s): trim lines, re-voice only those beats (`voice -- epNN a b c`).
+- Duplicate `credits.json` entries (a throttled download that finished later) → the first match
+  wins on screen; dedupe after swapping in user images.
 - Changing beat ids after voicing → `loadTimeline` falls back to the estimate
   (silent) until `npm run voice` is re-run.

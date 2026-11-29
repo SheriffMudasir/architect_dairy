@@ -1,8 +1,7 @@
 // Motion-graphic inserts layered over the 3D world: photos, name cards,
 // big numbers, stamps, quotes. All timing is relative to beats.
 import React from "react";
-import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useVideoConfig } from "remotion";
-import { Video } from "@remotion/media";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile } from "remotion";
 import { MONO, SANS } from "../fonts";
 import { C } from "../theme";
 import { Timeline } from "./timeline";
@@ -10,11 +9,11 @@ import type { Insert } from "./types";
 
 export type Credit = { name: string; title: string; creator?: string; license: string; source: string };
 
-type Active = { ins: Insert; u: number; start: number; end: number; local: number };
+export type Active = { ins: Insert; u: number; start: number; end: number; local: number };
 
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const IN = 0.45; // seconds to animate in
-const OUT = 0.35; // seconds to animate out
+export const OUT = 0.35; // seconds to animate out
 
 /** When an insert starts and ends (seconds), or null if its beat was cut. */
 export const insertWindow = (ins: Insert, tl: Timeline): { start: number; end: number } | null => {
@@ -61,7 +60,7 @@ export const activeInserts = (inserts: Insert[] | undefined, tl: Timeline, t: nu
 };
 
 /** 0..1 visibility envelope */
-const env = (a: Active, t: number) =>
+export const env = (a: Active, t: number) =>
   Math.min(
     // the opening shot must be fully visible on frame 0 (no fade-in from blank paper)
     a.start < 0.3 ? 1 : interpolate(t, [a.start, a.start + IN], [0, 1], clamp),
@@ -83,107 +82,11 @@ export const shakeAt = (actives: Active[]) => {
   return { x, y };
 };
 
-/** Full-bleed photos sit UNDER the paper gradient so they blend into the page. */
-export const FullBleed: React.FC<{ actives: Active[]; t: number; ep: string; dark?: boolean }> = ({ actives, t, ep, dark = false }) => {
-  const wash = dark ? "#0E0D0C" : C.paper;
-  const { fps } = useVideoConfig();
-  return (
-  <>
-    {actives.map((a, i) => {
-      if (a.ins.kind === "video") {
-        const ins = a.ins;
-        const [fx, fy] = ins.focus ?? [0.5, 0.5];
-        return (
-          <AbsoluteFill key={i} style={{ opacity: dark ? 1 : env(a, t), overflow: "hidden" }}>
-            <Sequence from={Math.round(a.start * fps)} layout="none">
-              <Video
-                src={staticFile(`${ep}/media/${ins.src}.mp4`)}
-                trimBefore={Math.round((ins.trimStart ?? 0) * fps)}
-                muted
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "cover",
-                  objectPosition: `${fx * 100}% ${fy * 100}%`,
-                  filter: ins.grade === "mono" ? "grayscale(1) contrast(1.05)" : "sepia(0.18) saturate(0.88) contrast(1.04)",
-                }}
-              />
-            </Sequence>
-            {dark ? null : <AbsoluteFill style={{ background: C.paper, opacity: 0.12, mixBlendMode: "multiply" }} />}
-          </AbsoluteFill>
-        );
-      }
-      if (a.ins.kind === "photo" && a.ins.layout === "wide") {
-        // small archive photo: full-width print over a blurred, darkened copy of itself
-        const ins = a.ins;
-        const life = interpolate(a.local, [0, a.end - a.start + OUT], [0, 1], clamp);
-        const z = ins.move === "out" ? 1.12 - 0.1 * life : 1.02 + 0.1 * life;
-        const src = staticFile(`${ep}/media/${ins.src}.jpg`);
-        const filter = ins.grade === "mono" ? "grayscale(1) contrast(1.1)" : "sepia(0.12) contrast(1.05)";
-        return (
-          <AbsoluteFill key={i} style={{ opacity: dark ? 1 : env(a, t), overflow: "hidden", background: wash }}>
-            <Img src={src} style={{ position: "absolute", inset: -80, width: "calc(100% + 160px)", height: "calc(100% + 160px)", objectFit: "cover", filter: `${filter} blur(38px) brightness(0.45)` }} />
-            <AbsoluteFill style={{ justifyContent: "center", alignItems: "center" }}>
-              <Img src={src} style={{ width: "100%", scale: String(z), filter, boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }} />
-            </AbsoluteFill>
-          </AbsoluteFill>
-        );
-      }
-      if (a.ins.kind !== "photo" || a.ins.layout !== "full") return null;
-      const ins = a.ins;
-      const o = env(a, t);
-      const life = interpolate(a.local, [0, a.end - a.start + OUT], [0, 1], clamp);
-      const move = ins.move ?? "in";
-      const zoom = move === "out" ? 1.2 - 0.12 * life : move === "in" ? 1.06 + 0.14 * life : 1.16;
-      const pan = 70; // px of travel for directional moves
-      const tx = move === "left" ? pan / 2 - pan * life : move === "right" ? -pan / 2 + pan * life : 0;
-      const ty = move === "up" ? pan / 2 - pan * life : move === "down" ? -pan / 2 + pan * life : 0;
-      const [fx, fy] = ins.focus ?? [0.5, 0.45];
-      return (
-        <AbsoluteFill key={i} style={{ opacity: dark ? 1 : o, overflow: "hidden", background: wash }}>
-          <Img
-            src={staticFile(`${ep}/media/${ins.src}.jpg`)}
-            style={{
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-              objectPosition: `${fx * 100}% ${fy * 100}%`,
-              scale: String(zoom),
-              translate: `${tx}px ${ty}px`,
-              transformOrigin: `${fx * 100}% ${fy * 100}%`,
-              filter: ins.grade === "mono" ? "grayscale(1) contrast(1.05) brightness(1.02)" : "sepia(0.18) saturate(0.88) contrast(1.04)",
-            }}
-          />
-          {/* paper wash keeps the palette (paper look only) */}
-          {dark ? null : <AbsoluteFill style={{ background: C.paper, opacity: 0.12, mixBlendMode: "multiply" }} />}
-          {ins.sweep ? (
-            <AbsoluteFill
-              style={{
-                background: `linear-gradient(115deg, transparent 30%, rgba(255,250,235,0.35) 48%, rgba(255,255,255,0.55) 50%, rgba(255,250,235,0.35) 52%, transparent 70%)`,
-                translate: `${interpolate(a.local, [0.3, 2.4], [-120, 120], clamp)}% 0`,
-                mixBlendMode: "screen",
-              }}
-            />
-          ) : null}
-          {/* reveal wipe (paper look only — the cinematic look hard-cuts) */}
-          {dark ? null : <AbsoluteFill
-            style={{
-              background: C.paper,
-              clipPath: `inset(0 0 ${a.start < 0.3 ? 100 : interpolate(a.local, [0, 0.55], [0, 100], { ...clamp, easing: Easing.bezier(0.7, 0, 0.2, 1) })}% 0)`,
-            }}
-          />}
-        </AbsoluteFill>
-      );
-    })}
-  </>
-  );
-};
-
 /** Veil that dims the world while a card / number is up. */
 export const veilAt = (actives: Active[], t: number) =>
   Math.max(0, ...actives.filter((a) => a.ins.kind === "number" || a.ins.kind === "quote" || a.ins.kind === "letters" || (a.ins.kind === "photo" && a.ins.layout === "card")).map((a) => env(a, t) * (a.ins.kind === "photo" ? 0.45 : 0.82)));
 
-const isAI = (c?: Credit) => (c as Credit & { provider?: string })?.provider === "ai";
+export const isAI = (c?: Credit) => (c as Credit & { provider?: string })?.provider === "ai";
 /** credits.json may set `label` (e.g. "ILLUSTRATION · AI") to override the line */
 export const creditLine = (c?: Credit) => ((c as Credit & { label?: string })?.label ? (c as Credit & { label?: string }).label! : creditLineOld(c));
 const creditLineOld = (c?: Credit) =>
@@ -422,49 +325,5 @@ export const Overlays: React.FC<{ actives: Active[]; t: number; ep: string; cred
       return null;
     })}
   </>
-  );
-};
-
-/** Thin 2012 ——●—— 2021 bar under the headline. */
-export const YearBar: React.FC<{ years: [number, number]; year: number; t: number; prevYear: number; beatStart: number }> = ({ years, year, prevYear, t, beatStart }) => {
-  const [a, b] = years;
-  const k = interpolate(t, [beatStart - 0.2, beatStart + 0.6], [prevYear, year], { ...clamp, easing: Easing.bezier(0.4, 0, 0.2, 1) });
-  const x = (k - a) / (b - a);
-  const W = 912;
-  return (
-    <div style={{ position: "absolute", left: 84, top: 392, width: W, height: 40 }}>
-      <div style={{ position: "absolute", left: 0, right: 0, top: 18, height: 2, background: "#CFC8BB" }} />
-      <div style={{ position: "absolute", left: 0, width: x * W, top: 17, height: 4, background: C.accent }} />
-      {Array.from({ length: b - a + 1 }, (_, i) => i)
-        .filter((i) => b - a <= 30 || (a + i) % 10 === 0)
-        .map((i) => (
-          <div key={i} style={{ position: "absolute", left: (i / (b - a)) * W - 1, top: 13, width: 2, height: 12, background: a + i <= k ? C.accent : "#BDB5A7" }} />
-        ))}
-      <div style={{ position: "absolute", left: x * W - 9, top: 10, width: 18, height: 18, borderRadius: 9, background: C.accent, boxShadow: `0 0 0 5px ${C.paper}` }} />
-      <div style={{ position: "absolute", left: 0, top: 30, fontFamily: MONO, fontSize: 16, color: C.inkSoft }}>{a}</div>
-      <div style={{ position: "absolute", right: 0, top: 30, fontFamily: MONO, fontSize: 16, color: C.inkSoft }}>{b}</div>
-    </div>
-  );
-};
-
-/** End card with photo credits (CC BY / BY-SA need attribution). */
-export const CreditsCard: React.FC<{ credits: Credit[]; t: number; start: number }> = ({ credits, t, start }) => {
-  if (!credits.length || t < start) return null;
-  const o = interpolate(t, [start, start + 0.5], [0, 1], clamp);
-  return (
-    <AbsoluteFill style={{ background: `${C.paper}F2`, opacity: o, padding: "0 90px", justifyContent: "center" }}>
-      <div style={{ fontFamily: MONO, fontSize: 24, letterSpacing: 6, color: C.accent, marginBottom: 26 }}>MEDIA CREDITS</div>
-      {credits.some(isAI) ? (
-        <div style={{ fontFamily: MONO, fontSize: 24, lineHeight: 1.4, color: C.ink, marginBottom: 8 }}>
-          AI visualisations — generated images/clips, illustrative only
-        </div>
-      ) : null}
-      {credits.filter((c) => !isAI(c)).map((c) => (
-        <div key={c.name} style={{ fontFamily: MONO, fontSize: 24, lineHeight: 1.4, color: C.ink, marginBottom: 8 }}>
-          {c.title.slice(0, 44)} — {c.creator ?? "unknown"} · {c.license}
-        </div>
-      ))}
-      <div style={{ fontFamily: MONO, fontSize: 22, color: C.inkSoft, marginTop: 24 }}>Full links in the description. 3D models: original reconstructions.</div>
-    </AbsoluteFill>
   );
 };
