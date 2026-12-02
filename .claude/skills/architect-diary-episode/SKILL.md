@@ -125,6 +125,7 @@ npm run media -- epNN get <openverse-id> <short-name>       # -> public/epNN/med
 | 05 | 1:47 | 1,532 | — | Kéré; **~50% gone by 3 s** (statement hook "FIRST AFRICAN PRITZKER WINNER", unknown face to US/UK); 2 shares, 14 saves, 3 comments (rate 0.3%, "higher"), 2 follows |
 | 06 | 2:04 | ? | ? | Bauhaus — first cinematic-look episode (posters, flash words, paper-craft AI) |
 | 07 | 1:55 | ? | ? | "Is fashion design?" — first real-clip episode + full comment engineering (the test) |
+| 08 | 2:09 | 1,249 | **18 s (14%)** | made outside this pipeline: "IS AI KILLING ARCHITECTS?" over an unknown talking face; **skip rate 55%**, ~35% left at 3 s; 8 shares, 1 comment, 3 follows; audience shifted younger + India 17% (US 10%, UK 7.5%) |
 
 Ep04 retention: 100% → ~70% by 3 s → ~55% by 15 s, then **flat ~50% to 1:40**, 28% at 2:00.
 Lessons: **story format (people + conflict + money + twist) holds viewers; length is not the
@@ -176,6 +177,13 @@ quick fact. Never pad — every beat must move the story.
 ("WHO OWNS ZAHA HADID?") opens a curiosity gap; a *statement* about someone the audience doesn't
 know ("FIRST AFRICAN PRITZKER WINNER") reads like a tribute post. Admirable ≠ shareable.
 **Target audience: US, UK, Europe** (user's decision).
+**Post-mortem ep01–08 (Dec 2026):** after ~15 s every episode holds (flat curves) — content and
+production are not the bottleneck; **the first 3 s and the topic are.** Only ep04 (famous real face +
+question + conflict) held ~70% at 3 s and spread (36 shares). Unknown faces, statements and
+saturated tech-anxiety topics ("Is AI killing…") get skipped and pull the audience away from US/UK/EU.
+Comments stay ~0 even when prompted: cold audiences (98% non-followers) rarely comment — prompts
+must be paired with the creator ritual (pinned stance, first-hour replies, Story poll). Until a hook is
+proven, keep unproven topics to 60–90 s and test two openings with Trial Reels.
 
 **Topic gate (stage 0)** — score every idea before research; go ahead only at ≥ 5/6:
 1. a name/place the US/UK/EU audience already knows
