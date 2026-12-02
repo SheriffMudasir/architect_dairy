@@ -124,7 +124,8 @@ npm run media -- epNN get <openverse-id> <short-name>       # -> public/epNN/med
 | 04 | 2:00 | 4,420 | **1m 8s (~57%)** | story/legal fight; 36 shares, 27 saves, 3 reposts, **1 comment**; 12 profile visits → 6 follows; 88% from Reels tab |
 | 05 | 1:47 | 1,532 | — | Kéré; **~50% gone by 3 s** (statement hook "FIRST AFRICAN PRITZKER WINNER", unknown face to US/UK); 2 shares, 14 saves, 3 comments (rate 0.3%, "higher"), 2 follows |
 | 06 | 2:04 | ? | ? | Bauhaus — first cinematic-look episode (posters, flash words, paper-craft AI) |
-| 07 | 1:55 | ? | ? | "Is fashion design?" — first real-clip episode + full comment engineering (the test) |
+| 07 | 1:55 | 952 (589 IG) | 25 s (22%) | "Is fashion design?" real clips + comment engineering: **best skip rate (33%) and best comment rate (0.6%, 4 comments, 2 reposts)** but small reach; lost 55%→35% between 5–10 s at the cut from her clip to narrator exposition; audience India 25% + **Qatar 22%** (topic pulled the Gulf), US 8%; 0 follows |
+| "$88M" | 1:58 | 2,000 | 41 s (35%) | made outside this pipeline in the old paper/iso look: billionaires suing their own NYC skyscraper — **US 27% (best ever)**, skip 43%, 4 shares, 0 comments, 0 follows; topic beat style |
 | 08 | 2:09 | 1,249 | **18 s (14%)** | made outside this pipeline: "IS AI KILLING ARCHITECTS?" over an unknown talking face; **skip rate 55%**, ~35% left at 3 s; 8 shares, 1 comment, 3 follows; audience shifted younger + India 17% (US 10%, UK 7.5%) |
 
 Ep04 retention: 100% → ~70% by 3 s → ~55% by 15 s, then **flat ~50% to 1:40**, 28% at 2:00.
@@ -177,6 +178,14 @@ quick fact. Never pad — every beat must move the story.
 ("WHO OWNS ZAHA HADID?") opens a curiosity gap; a *statement* about someone the audience doesn't
 know ("FIRST AFRICAN PRITZKER WINNER") reads like a tribute post. Admirable ≠ shareable.
 **Target audience: US, UK, Europe** (user's decision).
+**Post-mortem update (Dec 2026, with ep07 + "$88M"):** (1) **topic sets reach AND geography** —
+US money/legal fights over famous buildings (ep04 Zaha, "$88M" NYC) bring the most views and the US
+audience; a Qatar topic brings Qatar/India, AI brings India/young. (2) Comment engineering works
+(ep07 comment rate 0.6% = 6× anything else) but can't create reach — pair it with a US money-conflict
+topic. (3) Don't explain who people are right after the hook: keep the conflict moving, introduce
+people in passing (ep07's drop at 5–10 s). (4) Openers built on someone else's footage may be
+limited by Instagram's originality ranking — keep real clips as quotes inside our own visuals,
+never the opening shot on its own. (5) Follows ≈ 0 without a series promise.
 **Post-mortem ep01–08 (Dec 2026):** after ~15 s every episode holds (flat curves) — content and
 production are not the bottleneck; **the first 3 s and the topic are.** Only ep04 (famous real face +
 question + conflict) held ~70% at 3 s and spread (36 shares). Unknown faces, statements and
