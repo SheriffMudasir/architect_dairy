@@ -18,5 +18,75 @@
     "license": "CC BY-SA 2.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
     "source": "https://www.flickr.com/photos/23165290@N00/8302753756"
+  },
+  {
+    "name": "eastwing-entrance",
+    "file": "ep09/media/eastwing-entrance.jpg",
+    "provider": "openverse",
+    "title": "White House East Wing Entrance",
+    "creator": "Ryan Somma",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/14405058@N08/16066885145"
+  },
+  {
+    "name": "eastwing-entrance2",
+    "file": "ep09/media/eastwing-entrance2.jpg",
+    "provider": "openverse",
+    "title": "White House East Wing Entrance",
+    "creator": "Ryan Somma",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/14405058@N08/15879573170"
+  },
+  {
+    "name": "supreme-court",
+    "file": "ep09/media/supreme-court.jpg",
+    "provider": "openverse",
+    "title": "U.S. Supreme Court Building, Washington, D. C.",
+    "creator": "Boston Public Library",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/24029425@N06/8163993509"
+  },
+  {
+    "name": "trump-wh",
+    "file": "ep09/media/trump-wh.jpg",
+    "provider": "openverse",
+    "title": "President Trump's First 100 Days: 6",
+    "creator": "The White House",
+    "license": "CC PDM 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://www.flickr.com/photos/148748355@N05/34252546901"
+  },
+  {
+    "name": "east-room-dinner",
+    "file": "ep09/media/east-room-dinner.jpg",
+    "provider": "openverse",
+    "title": "President Trump Welcomes the President of Mexico to the White House",
+    "creator": "The White House",
+    "license": "CC PDM 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://www.flickr.com/photos/148748355@N05/50094671916"
+  },
+  {
+    "name": "wh-dinner",
+    "file": "ep09/media/wh-dinner.jpg",
+    "provider": "openverse",
+    "title": "White House Historical Association Dinner",
+    "creator": "The White House",
+    "license": "CC PDM 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://www.flickr.com/photos/148748355@N05/33991437038"
+  },
+  {
+    "name": "capitol",
+    "file": "ep09/media/capitol.jpg",
+    "provider": "openverse",
+    "title": "US Capitol Dome on an Overcast Evening",
+    "creator": "John Brighenti",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://www.flickr.com/photos/94359914@N06/46185915012"
   }
 ]
