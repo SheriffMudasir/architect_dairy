@@ -1,0 +1,19 @@
+provider: lyria
+
+Instrumental underscore for a 105-second short architecture documentary: "The White House Ballroom". No vocals. It sits under a spoken voiceover, so keep it sparse, mid-low register, nothing busy in the speech frequencies.
+
+Instruments: low pulsing strings, deep synth bass, sparse piano, ticking percussion, heavy timpani hits. Tense political-thriller documentary score, restrained, never melodramatic. Key: D minor. Tempo around 92 BPM.
+
+Structure (timestamps):
+- 0s–19s: cold open: a ticking pulse, then a heavy hit on the demolition.
+- 21s–50s: steady tension, rising with each price jump.
+- 50s–71s: legal thriller: driving strings, hits on each ruling.
+- 71s–98s: balanced, questioning, holding on the debate.
+- 99s–105s: a short upbeat sting for the series tease.
+
+--- model notes ---
+[[A0]]
+[[B1]]
+[[C2]]
+[[D3]]
+[[E4]]

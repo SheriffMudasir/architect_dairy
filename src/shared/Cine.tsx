@@ -163,7 +163,7 @@ export const CineOverlays: React.FC<{ actives: Active[]; t: number; ep: string; 
         return (
           <AbsoluteFill key={i} style={{ background: bg, clipPath: `inset(${out}% 0 ${100 - wipe}% 0)` }}>
             <div style={{ position: "absolute", left: 80, top: 640, fontFamily: SANS, fontWeight: 800, fontSize: 420, lineHeight: 1, color: fg, letterSpacing: -20 }}>{ins.n}</div>
-            <div style={{ position: "absolute", left: 90, top: 1120, fontFamily: SANS, fontWeight: 800, fontSize: 110, lineHeight: 0.95, color: fg, letterSpacing: -3, textTransform: "uppercase" }}>{ins.title}</div>
+            <div style={{ position: "absolute", left: 90, top: 1120, fontFamily: SANS, fontWeight: 800, fontSize: ins.title.length > 14 ? 80 : 110, lineHeight: 0.95, color: fg, letterSpacing: -3, textTransform: "uppercase", right: 80 }}>{ins.title}</div>
             <div style={{ position: "absolute", left: 96, top: 600, width: 180, height: 14, background: fg }} />
           </AbsoluteFill>
         );

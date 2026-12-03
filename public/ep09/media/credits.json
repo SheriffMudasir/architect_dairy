@@ -1,0 +1,22 @@
+[
+  {
+    "name": "north-portico",
+    "file": "ep09/media/north-portico.jpg",
+    "provider": "openverse",
+    "title": "White House North Portico",
+    "creator": "jiuguangw",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/32366606@N00/5135514738"
+  },
+  {
+    "name": "north-portico2",
+    "file": "ep09/media/north-portico2.jpg",
+    "provider": "openverse",
+    "title": "White House north portico 02 - 2012-12-19",
+    "creator": "Tim Evanson",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://www.flickr.com/photos/23165290@N00/8302753756"
+  }
+]

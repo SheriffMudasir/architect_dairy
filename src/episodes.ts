@@ -7,6 +7,7 @@ import { EP04 } from "./ep04";
 import { EP05 } from "./ep05";
 import { EP06 } from "./ep06";
 import { EP07 } from "./ep07";
+import { EP09 } from "./ep09";
 // @new-episode-import
 
 export const EPISODES: EpisodeDef[] = [
@@ -17,5 +18,6 @@ export const EPISODES: EpisodeDef[] = [
   EP05,
   EP06,
   EP07,
+  EP09,
   // @new-episode-entry
 ];

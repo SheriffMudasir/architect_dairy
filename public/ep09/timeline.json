@@ -1,0 +1,1223 @@
+{
+ "beats": [
+  {
+   "id": "hook",
+   "start": 0.1,
+   "end": 7.272,
+   "audio": "ep09/audio/hook.wav"
+  },
+  {
+   "id": "gone",
+   "start": 7.772,
+   "end": 10.708,
+   "audio": "ep09/audio/gone.wav"
+  },
+  {
+   "id": "side",
+   "start": 11.208,
+   "end": 18.52,
+   "audio": "ep09/audio/side.wav"
+  },
+  {
+   "id": "lost",
+   "start": 20.52,
+   "end": 26.92,
+   "audio": "ep09/audio/lost.wav"
+  },
+  {
+   "id": "size",
+   "start": 27.42,
+   "end": 33.21,
+   "audio": "ep09/audio/size.wav"
+  },
+  {
+   "id": "price",
+   "start": 33.71,
+   "end": 40.502,
+   "audio": "ep09/audio/price.wav"
+  },
+  {
+   "id": "donors",
+   "start": 41.002,
+   "end": 49.861,
+   "audio": "ep09/audio/donors.wav"
+  },
+  {
+   "id": "courts",
+   "start": 50.361,
+   "end": 58.299,
+   "audio": "ep09/audio/courts.wav"
+  },
+  {
+   "id": "scotus",
+   "start": 58.799,
+   "end": 67.102,
+   "audio": "ep09/audio/scotus.wav"
+  },
+  {
+   "id": "topping",
+   "start": 67.602,
+   "end": 70.528,
+   "audio": "ep09/audio/topping.wav"
+  },
+  {
+   "id": "pro",
+   "start": 71.028,
+   "end": 76.607,
+   "audio": "ep09/audio/pro.wav"
+  },
+  {
+   "id": "con",
+   "start": 77.107,
+   "end": 84.238,
+   "audio": "ep09/audio/con.wav"
+  },
+  {
+   "id": "line",
+   "start": 84.738,
+   "end": 88.152,
+   "audio": "ep09/audio/line.wav"
+  },
+  {
+   "id": "keep",
+   "start": 88.652,
+   "end": 98.428,
+   "audio": "ep09/audio/keep.wav"
+  },
+  {
+   "id": "next",
+   "start": 98.928,
+   "end": 103.588,
+   "audio": "ep09/audio/next.wav"
+  }
+ ],
+ "words": [
+  {
+   "text": "July",
+   "startMs": 100,
+   "endMs": 603
+  },
+  {
+   "text": " 2025:",
+   "startMs": 603,
+   "endMs": 1973
+  },
+  {
+   "text": " It",
+   "startMs": 2198,
+   "endMs": 2465
+  },
+  {
+   "text": " won't",
+   "startMs": 2465,
+   "endMs": 2732
+  },
+  {
+   "text": " interfere",
+   "startMs": 2732,
+   "endMs": 3474
+  },
+  {
+   "text": " with",
+   "startMs": 3474,
+   "endMs": 3741
+  },
+  {
+   "text": " the",
+   "startMs": 3741,
+   "endMs": 4008
+  },
+  {
+   "text": " current",
+   "startMs": 4008,
+   "endMs": 4473
+  },
+  {
+   "text": " building.",
+   "startMs": 4473,
+   "endMs": 4938
+  },
+  {
+   "text": " It'll",
+   "startMs": 4938,
+   "endMs": 5205
+  },
+  {
+   "text": " be",
+   "startMs": 5205,
+   "endMs": 5472
+  },
+  {
+   "text": " near",
+   "startMs": 5472,
+   "endMs": 5739
+  },
+  {
+   "text": " it,",
+   "startMs": 5739,
+   "endMs": 6006
+  },
+  {
+   "text": " but",
+   "startMs": 6006,
+   "endMs": 6273
+  },
+  {
+   "text": " not",
+   "startMs": 6273,
+   "endMs": 6540
+  },
+  {
+   "text": " touching",
+   "startMs": 6540,
+   "endMs": 7005
+  },
+  {
+   "text": " it.",
+   "startMs": 7005,
+   "endMs": 7272
+  },
+  {
+   "text": " Three",
+   "startMs": 7772,
+   "endMs": 8101
+  },
+  {
+   "text": " months",
+   "startMs": 8101,
+   "endMs": 8430
+  },
+  {
+   "text": " later,",
+   "startMs": 8430,
+   "endMs": 9002
+  },
+  {
+   "text": " the",
+   "startMs": 9395,
+   "endMs": 9643
+  },
+  {
+   "text": " East",
+   "startMs": 9643,
+   "endMs": 9891
+  },
+  {
+   "text": " Wing",
+   "startMs": 9891,
+   "endMs": 10139
+  },
+  {
+   "text": " was",
+   "startMs": 10139,
+   "endMs": 10387
+  },
+  {
+   "text": " gone.",
+   "startMs": 10387,
+   "endMs": 10708
+  },
+  {
+   "text": " In",
+   "startMs": 11208,
+   "endMs": 11488
+  },
+  {
+   "text": " its",
+   "startMs": 11488,
+   "endMs": 11769
+  },
+  {
+   "text": " place:",
+   "startMs": 11769,
+   "endMs": 12132
+  },
+  {
+   "text": " a",
+   "startMs": 12132,
+   "endMs": 12364
+  },
+  {
+   "text": " new",
+   "startMs": 12364,
+   "endMs": 12595
+  },
+  {
+   "text": " wing",
+   "startMs": 12595,
+   "endMs": 12827
+  },
+  {
+   "text": " bigger",
+   "startMs": 12827,
+   "endMs": 13230
+  },
+  {
+   "text": " than",
+   "startMs": 13230,
+   "endMs": 13462
+  },
+  {
+   "text": " the",
+   "startMs": 13462,
+   "endMs": 13694
+  },
+  {
+   "text": " mansion",
+   "startMs": 13694,
+   "endMs": 14097
+  },
+  {
+   "text": " itself.",
+   "startMs": 14097,
+   "endMs": 14500
+  },
+  {
+   "text": " Upgrade,",
+   "startMs": 15168,
+   "endMs": 15712
+  },
+  {
+   "text": " or",
+   "startMs": 15712,
+   "endMs": 15999
+  },
+  {
+   "text": " vandalism?",
+   "startMs": 15999,
+   "endMs": 16710
+  },
+  {
+   "text": " Pick",
+   "startMs": 17368,
+   "endMs": 17532
+  },
+  {
+   "text": " a",
+   "startMs": 17532,
+   "endMs": 17695
+  },
+  {
+   "text": " side",
+   "startMs": 17695,
+   "endMs": 17908
+  },
+  {
+   "text": " in",
+   "startMs": 17908,
+   "endMs": 18071
+  },
+  {
+   "text": " the",
+   "startMs": 18071,
+   "endMs": 18235
+  },
+  {
+   "text": " comments.",
+   "startMs": 18235,
+   "endMs": 18520
+  },
+  {
+   "text": " The",
+   "startMs": 20520,
+   "endMs": 20794
+  },
+  {
+   "text": " East",
+   "startMs": 20794,
+   "endMs": 21068
+  },
+  {
+   "text": " Wing",
+   "startMs": 21068,
+   "endMs": 21342
+  },
+  {
+   "text": " dated",
+   "startMs": 21342,
+   "endMs": 21818
+  },
+  {
+   "text": " back",
+   "startMs": 21818,
+   "endMs": 22092
+  },
+  {
+   "text": " to",
+   "startMs": 22092,
+   "endMs": 22366
+  },
+  {
+   "text": " 1902.",
+   "startMs": 22366,
+   "endMs": 23664
+  },
+  {
+   "text": " It",
+   "startMs": 23837,
+   "endMs": 24065
+  },
+  {
+   "text": " was",
+   "startMs": 24065,
+   "endMs": 24293
+  },
+  {
+   "text": " the",
+   "startMs": 24293,
+   "endMs": 24521
+  },
+  {
+   "text": " First",
+   "startMs": 24521,
+   "endMs": 24749
+  },
+  {
+   "text": " Lady's",
+   "startMs": 24749,
+   "endMs": 25146
+  },
+  {
+   "text": " office,",
+   "startMs": 25146,
+   "endMs": 25611
+  },
+  {
+   "text": " and",
+   "startMs": 25611,
+   "endMs": 25839
+  },
+  {
+   "text": " the",
+   "startMs": 25839,
+   "endMs": 26067
+  },
+  {
+   "text": " public's",
+   "startMs": 26067,
+   "endMs": 26464
+  },
+  {
+   "text": " way",
+   "startMs": 26464,
+   "endMs": 26692
+  },
+  {
+   "text": " in.",
+   "startMs": 26692,
+   "endMs": 26920
+  },
+  {
+   "text": " The",
+   "startMs": 27420,
+   "endMs": 27668
+  },
+  {
+   "text": " new",
+   "startMs": 27668,
+   "endMs": 27916
+  },
+  {
+   "text": " wing:",
+   "startMs": 27916,
+   "endMs": 28163
+  },
+  {
+   "text": " about",
+   "startMs": 28163,
+   "endMs": 28546
+  },
+  {
+   "text": " 90,000",
+   "startMs": 28546,
+   "endMs": 29848
+  },
+  {
+   "text": " square",
+   "startMs": 29848,
+   "endMs": 30133
+  },
+  {
+   "text": " feet.",
+   "startMs": 30133,
+   "endMs": 30353
+  },
+  {
+   "text": " The",
+   "startMs": 30768,
+   "endMs": 31002
+  },
+  {
+   "text": " mansion:",
+   "startMs": 31002,
+   "endMs": 31411
+  },
+  {
+   "text": " about",
+   "startMs": 31411,
+   "endMs": 31819
+  },
+  {
+   "text": " 55,000.",
+   "startMs": 31819,
+   "endMs": 33210
+  },
+  {
+   "text": " And",
+   "startMs": 33710,
+   "endMs": 34016
+  },
+  {
+   "text": " the",
+   "startMs": 34016,
+   "endMs": 34322
+  },
+  {
+   "text": " price",
+   "startMs": 34322,
+   "endMs": 34719
+  },
+  {
+   "text": " kept",
+   "startMs": 34719,
+   "endMs": 35025
+  },
+  {
+   "text": " climbing:",
+   "startMs": 35025,
+   "endMs": 35558
+  },
+  {
+   "text": " 200",
+   "startMs": 35558,
+   "endMs": 36524
+  },
+  {
+   "text": " million",
+   "startMs": 36524,
+   "endMs": 36998
+  },
+  {
+   "text": " dollars,",
+   "startMs": 36998,
+   "endMs": 37471
+  },
+  {
+   "text": " then",
+   "startMs": 37672,
+   "endMs": 37983
+  },
+  {
+   "text": " 300,",
+   "startMs": 37983,
+   "endMs": 39087
+  },
+  {
+   "text": " then",
+   "startMs": 39087,
+   "endMs": 39397
+  },
+  {
+   "text": " 400.",
+   "startMs": 39397,
+   "endMs": 40502
+  },
+  {
+   "text": " The",
+   "startMs": 41002,
+   "endMs": 41247
+  },
+  {
+   "text": " White",
+   "startMs": 41247,
+   "endMs": 41566
+  },
+  {
+   "text": " House",
+   "startMs": 41566,
+   "endMs": 41884
+  },
+  {
+   "text": " says",
+   "startMs": 41884,
+   "endMs": 42130
+  },
+  {
+   "text": " donors",
+   "startMs": 42130,
+   "endMs": 42557
+  },
+  {
+   "text": " are",
+   "startMs": 42557,
+   "endMs": 42876
+  },
+  {
+   "text": " paying,",
+   "startMs": 42876,
+   "endMs": 43122
+  },
+  {
+   "text": " reportedly",
+   "startMs": 43358,
+   "endMs": 44241
+  },
+  {
+   "text": " including",
+   "startMs": 44241,
+   "endMs": 44921
+  },
+  {
+   "text": " Amazon,",
+   "startMs": 44921,
+   "endMs": 45600
+  },
+  {
+   "text": " Apple,",
+   "startMs": 45600,
+   "endMs": 45955
+  },
+  {
+   "text": " Google",
+   "startMs": 45955,
+   "endMs": 46303
+  },
+  {
+   "text": " and",
+   "startMs": 46303,
+   "endMs": 46571
+  },
+  {
+   "text": " Lockheed",
+   "startMs": 46571,
+   "endMs": 47037
+  },
+  {
+   "text": " Martin.",
+   "startMs": 47037,
+   "endMs": 47503
+  },
+  {
+   "text": " Critics",
+   "startMs": 47799,
+   "endMs": 48222
+  },
+  {
+   "text": " ask",
+   "startMs": 48222,
+   "endMs": 48465
+  },
+  {
+   "text": " what",
+   "startMs": 48465,
+   "endMs": 48708
+  },
+  {
+   "text": " they",
+   "startMs": 48708,
+   "endMs": 48952
+  },
+  {
+   "text": " get",
+   "startMs": 48952,
+   "endMs": 49195
+  },
+  {
+   "text": " in",
+   "startMs": 49195,
+   "endMs": 49438
+  },
+  {
+   "text": " return.",
+   "startMs": 49438,
+   "endMs": 49861
+  },
+  {
+   "text": " Then",
+   "startMs": 50361,
+   "endMs": 50658
+  },
+  {
+   "text": " the",
+   "startMs": 50658,
+   "endMs": 50956
+  },
+  {
+   "text": " courts.",
+   "startMs": 50956,
+   "endMs": 51253
+  },
+  {
+   "text": " In",
+   "startMs": 51253,
+   "endMs": 51550
+  },
+  {
+   "text": " March,",
+   "startMs": 51550,
+   "endMs": 51847
+  },
+  {
+   "text": " a",
+   "startMs": 51847,
+   "endMs": 52138
+  },
+  {
+   "text": " judge",
+   "startMs": 52138,
+   "endMs": 52515
+  },
+  {
+   "text": " halted",
+   "startMs": 52515,
+   "endMs": 53022
+  },
+  {
+   "text": " construction",
+   "startMs": 53022,
+   "endMs": 53744
+  },
+  {
+   "text": " until",
+   "startMs": 53744,
+   "endMs": 54250
+  },
+  {
+   "text": " Congress",
+   "startMs": 54250,
+   "endMs": 54757
+  },
+  {
+   "text": " approved",
+   "startMs": 54757,
+   "endMs": 55479
+  },
+  {
+   "text": " it.",
+   "startMs": 55479,
+   "endMs": 55770
+  },
+  {
+   "text": " In",
+   "startMs": 56104,
+   "endMs": 56371
+  },
+  {
+   "text": " August,",
+   "startMs": 56371,
+   "endMs": 56836
+  },
+  {
+   "text": " an",
+   "startMs": 56836,
+   "endMs": 57102
+  },
+  {
+   "text": " appeals",
+   "startMs": 57102,
+   "endMs": 57567
+  },
+  {
+   "text": " court",
+   "startMs": 57567,
+   "endMs": 57834
+  },
+  {
+   "text": " agreed.",
+   "startMs": 57834,
+   "endMs": 58299
+  },
+  {
+   "text": " Then",
+   "startMs": 58799,
+   "endMs": 59145
+  },
+  {
+   "text": " the",
+   "startMs": 59145,
+   "endMs": 59491
+  },
+  {
+   "text": " Supreme",
+   "startMs": 59491,
+   "endMs": 60196
+  },
+  {
+   "text": " Court",
+   "startMs": 60196,
+   "endMs": 60542
+  },
+  {
+   "text": " let",
+   "startMs": 60542,
+   "endMs": 60888
+  },
+  {
+   "text": " it",
+   "startMs": 60888,
+   "endMs": 61234
+  },
+  {
+   "text": " continue,",
+   "startMs": 61234,
+   "endMs": 61939
+  },
+  {
+   "text": " five",
+   "startMs": 62283,
+   "endMs": 62587
+  },
+  {
+   "text": " to",
+   "startMs": 62587,
+   "endMs": 62822
+  },
+  {
+   "text": " four,",
+   "startMs": 62822,
+   "endMs": 63057
+  },
+  {
+   "text": " without",
+   "startMs": 63057,
+   "endMs": 63327
+  },
+  {
+   "text": " ruling",
+   "startMs": 63327,
+   "endMs": 63597
+  },
+  {
+   "text": " on",
+   "startMs": 63597,
+   "endMs": 63752
+  },
+  {
+   "text": " whether",
+   "startMs": 63752,
+   "endMs": 64022
+  },
+  {
+   "text": " it's",
+   "startMs": 64022,
+   "endMs": 64177
+  },
+  {
+   "text": " legal.",
+   "startMs": 64177,
+   "endMs": 64447
+  },
+  {
+   "text": " Even",
+   "startMs": 65191,
+   "endMs": 65594
+  },
+  {
+   "text": " the",
+   "startMs": 65594,
+   "endMs": 65825
+  },
+  {
+   "text": " Chief",
+   "startMs": 65825,
+   "endMs": 66057
+  },
+  {
+   "text": " Justice",
+   "startMs": 66057,
+   "endMs": 66528
+  },
+  {
+   "text": " dissented.",
+   "startMs": 66528,
+   "endMs": 67102
+  },
+  {
+   "text": " Last",
+   "startMs": 67602,
+   "endMs": 67936
+  },
+  {
+   "text": " month,",
+   "startMs": 67936,
+   "endMs": 68271
+  },
+  {
+   "text": " the",
+   "startMs": 68271,
+   "endMs": 68606
+  },
+  {
+   "text": " final",
+   "startMs": 68606,
+   "endMs": 69189
+  },
+  {
+   "text": " steel",
+   "startMs": 69189,
+   "endMs": 69523
+  },
+  {
+   "text": " beam",
+   "startMs": 69523,
+   "endMs": 69858
+  },
+  {
+   "text": " went",
+   "startMs": 69858,
+   "endMs": 70193
+  },
+  {
+   "text": " up.",
+   "startMs": 70193,
+   "endMs": 70528
+  },
+  {
+   "text": " Supporters",
+   "startMs": 71028,
+   "endMs": 71691
+  },
+  {
+   "text": " say",
+   "startMs": 71691,
+   "endMs": 71958
+  },
+  {
+   "text": " presidents",
+   "startMs": 71958,
+   "endMs": 72621
+  },
+  {
+   "text": " always",
+   "startMs": 72621,
+   "endMs": 73086
+  },
+  {
+   "text": " change",
+   "startMs": 73086,
+   "endMs": 73432
+  },
+  {
+   "text": " the",
+   "startMs": 73432,
+   "endMs": 73699
+  },
+  {
+   "text": " White",
+   "startMs": 73699,
+   "endMs": 74045
+  },
+  {
+   "text": " House.",
+   "startMs": 74045,
+   "endMs": 74392
+  },
+  {
+   "text": " Truman",
+   "startMs": 74630,
+   "endMs": 75070
+  },
+  {
+   "text": " gutted",
+   "startMs": 75070,
+   "endMs": 75511
+  },
+  {
+   "text": " the",
+   "startMs": 75511,
+   "endMs": 75764
+  },
+  {
+   "text": " entire",
+   "startMs": 75764,
+   "endMs": 76279
+  },
+  {
+   "text": " house.",
+   "startMs": 76279,
+   "endMs": 76607
+  },
+  {
+   "text": " Critics",
+   "startMs": 77107,
+   "endMs": 77568
+  },
+  {
+   "text": " say",
+   "startMs": 77568,
+   "endMs": 77833
+  },
+  {
+   "text": " this",
+   "startMs": 77833,
+   "endMs": 78098
+  },
+  {
+   "text": " is",
+   "startMs": 78098,
+   "endMs": 78363
+  },
+  {
+   "text": " different:",
+   "startMs": 78363,
+   "endMs": 79020
+  },
+  {
+   "text": " torn",
+   "startMs": 79261,
+   "endMs": 79533
+  },
+  {
+   "text": " down",
+   "startMs": 79533,
+   "endMs": 79804
+  },
+  {
+   "text": " before",
+   "startMs": 79804,
+   "endMs": 80358
+  },
+  {
+   "text": " approval,",
+   "startMs": 80358,
+   "endMs": 81032
+  },
+  {
+   "text": " and",
+   "startMs": 81195,
+   "endMs": 81391
+  },
+  {
+   "text": " paid",
+   "startMs": 81391,
+   "endMs": 81588
+  },
+  {
+   "text": " for",
+   "startMs": 81588,
+   "endMs": 81784
+  },
+  {
+   "text": " by",
+   "startMs": 81784,
+   "endMs": 81981
+  },
+  {
+   "text": " companies",
+   "startMs": 81981,
+   "endMs": 82469
+  },
+  {
+   "text": " with",
+   "startMs": 82469,
+   "endMs": 82665
+  },
+  {
+   "text": " business",
+   "startMs": 82665,
+   "endMs": 83153
+  },
+  {
+   "text": " before",
+   "startMs": 83153,
+   "endMs": 83554
+  },
+  {
+   "text": " the",
+   "startMs": 83554,
+   "endMs": 83750
+  },
+  {
+   "text": " government.",
+   "startMs": 83750,
+   "endMs": 84238
+  },
+  {
+   "text": " So:",
+   "startMs": 84738,
+   "endMs": 85349
+  },
+  {
+   "text": " tradition,",
+   "startMs": 85673,
+   "endMs": 86325
+  },
+  {
+   "text": " or",
+   "startMs": 86551,
+   "endMs": 86869
+  },
+  {
+   "text": " a",
+   "startMs": 86869,
+   "endMs": 87187
+  },
+  {
+   "text": " line",
+   "startMs": 87187,
+   "endMs": 87599
+  },
+  {
+   "text": " crossed?",
+   "startMs": 87599,
+   "endMs": 88152
+  },
+  {
+   "text": " The",
+   "startMs": 88652,
+   "endMs": 88869
+  },
+  {
+   "text": " real",
+   "startMs": 88869,
+   "endMs": 89086
+  },
+  {
+   "text": " question:",
+   "startMs": 89086,
+   "endMs": 89463
+  },
+  {
+   "text": " in",
+   "startMs": 90008,
+   "endMs": 90538
+  },
+  {
+   "text": " 2029,",
+   "startMs": 90538,
+   "endMs": 93050
+  },
+  {
+   "text": " a",
+   "startMs": 93646,
+   "endMs": 93958
+  },
+  {
+   "text": " new",
+   "startMs": 93958,
+   "endMs": 94270
+  },
+  {
+   "text": " president",
+   "startMs": 94270,
+   "endMs": 95045
+  },
+  {
+   "text": " moves",
+   "startMs": 95045,
+   "endMs": 95588
+  },
+  {
+   "text": " in.",
+   "startMs": 95588,
+   "endMs": 95900
+  },
+  {
+   "text": " Keep",
+   "startMs": 96426,
+   "endMs": 96612
+  },
+  {
+   "text": " it,",
+   "startMs": 96612,
+   "endMs": 96798
+  },
+  {
+   "text": " or",
+   "startMs": 96798,
+   "endMs": 96943
+  },
+  {
+   "text": " tear",
+   "startMs": 96943,
+   "endMs": 97087
+  },
+  {
+   "text": " it",
+   "startMs": 97087,
+   "endMs": 97232
+  },
+  {
+   "text": " down?",
+   "startMs": 97232,
+   "endMs": 97376
+  },
+  {
+   "text": " Comment",
+   "startMs": 97860,
+   "endMs": 98069
+  },
+  {
+   "text": " keep",
+   "startMs": 98069,
+   "endMs": 98188
+  },
+  {
+   "text": " or",
+   "startMs": 98188,
+   "endMs": 98308
+  },
+  {
+   "text": " tear.",
+   "startMs": 98308,
+   "endMs": 98428
+  },
+  {
+   "text": " Next:",
+   "startMs": 98928,
+   "endMs": 99638
+  },
+  {
+   "text": " the",
+   "startMs": 99870,
+   "endMs": 100127
+  },
+  {
+   "text": " San",
+   "startMs": 100127,
+   "endMs": 100383
+  },
+  {
+   "text": " Francisco",
+   "startMs": 100383,
+   "endMs": 101020
+  },
+  {
+   "text": " tower",
+   "startMs": 101020,
+   "endMs": 101466
+  },
+  {
+   "text": " that's",
+   "startMs": 101466,
+   "endMs": 101723
+  },
+  {
+   "text": " sinking.",
+   "startMs": 101723,
+   "endMs": 102169
+  },
+  {
+   "text": " Follow",
+   "startMs": 102570,
+   "endMs": 102944
+  },
+  {
+   "text": " for",
+   "startMs": 102944,
+   "endMs": 103158
+  },
+  {
+   "text": " part",
+   "startMs": 103158,
+   "endMs": 103373
+  },
+  {
+   "text": " two.",
+   "startMs": 103373,
+   "endMs": 103588
+  }
+ ],
+ "total": 104.588,
+ "music": "ep09/music.wav"
+}

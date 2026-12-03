@@ -197,10 +197,10 @@ export const Overlays: React.FC<{ actives: Active[]; t: number; ep: string; cred
         const count = interpolate(a.local, [0.1, 1.1], [0, ins.value], { ...clamp, easing: Easing.bezier(0.2, 0.8, 0.2, 1) });
         const landed = a.local > 1.1;
         const bump = landed ? interpolate(a.local, [1.1, 1.25, 1.45], [1, 1.06, 1], clamp) : 1;
-        const col = ins.accent ? C.accent : C.ink;
+        const col = ins.accent ? C.accent : dark ? "#FFFFFF" : C.ink;
         return (
           <AbsoluteFill key={i} style={{ opacity: o, alignItems: "center", justifyContent: "center", paddingBottom: 140 }}>
-            <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: 6, color: C.inkSoft, marginBottom: 18 }}>{ins.label.toUpperCase()}</div>
+            <div style={{ fontFamily: MONO, fontSize: 30, letterSpacing: 6, color: dark ? "#BDB6AA" : C.inkSoft, marginBottom: 18 }}>{ins.label.toUpperCase()}</div>
             <div
               style={{
                 fontFamily: SANS,
@@ -218,7 +218,7 @@ export const Overlays: React.FC<{ actives: Active[]; t: number; ep: string; cred
               {ins.suffix}
             </div>
             {ins.sub ? (
-              <div style={{ fontFamily: SANS, fontWeight: 600, fontSize: 44, color: C.ink, marginTop: 14, opacity: interpolate(a.local, [1.2, 1.6], [0, 1], clamp) }}>{ins.sub}</div>
+              <div style={{ fontFamily: SANS, fontWeight: 600, fontSize: 44, color: dark ? "#FFFFFF" : C.ink, marginTop: 14, opacity: interpolate(a.local, [1.2, 1.6], [0, 1], clamp) }}>{ins.sub}</div>
             ) : null}
           </AbsoluteFill>
         );
@@ -317,8 +317,8 @@ export const Overlays: React.FC<{ actives: Active[]; t: number; ep: string; cred
         return (
           <AbsoluteFill key={i} style={{ opacity: o, alignItems: "center", justifyContent: "center", padding: "0 110px 140px" }}>
             <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 210, color: C.accent, lineHeight: 0.6, height: 90, alignSelf: "flex-start" }}>“</div>
-            <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 96, letterSpacing: -2, lineHeight: 1.02, color: C.ink, textAlign: "center", scale: String(0.94 + 0.06 * pop) }}>{ins.text}</div>
-            <div style={{ fontFamily: MONO, fontSize: 26, letterSpacing: 5, color: C.inkSoft, marginTop: 30 }}>— {ins.by.toUpperCase()}</div>
+            <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 96, letterSpacing: -2, lineHeight: 1.02, color: dark ? "#FFFFFF" : C.ink, textAlign: "center", scale: String(0.94 + 0.06 * pop) }}>{ins.text}</div>
+            <div style={{ fontFamily: MONO, fontSize: 26, letterSpacing: 5, color: dark ? "#BDB6AA" : C.inkSoft, marginTop: 30 }}>— {ins.by.toUpperCase()}</div>
           </AbsoluteFill>
         );
       }
